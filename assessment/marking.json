@@ -1,0 +1,844 @@
+[
+ {
+  "title": "Undergraduate Examination Paper A",
+  "total": 70,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "A department has 40 sensors. Each sends 120 payload bytes plus 48 overhead bytes every 0.5 seconds. Derive payload and offered rates, then add 25 percent capacity margin.",
+      "answer": "Payload 76800 b/s. Offered 107520 b/s. With margin 134400 b/s. These are average-rate values before physical overhead.",
+      "credits": [
+       {
+        "criterion": "Derivation and units",
+        "marks": 2
+       },
+       {
+        "criterion": "Payload",
+        "marks": 2
+       },
+       {
+        "criterion": "Offered rate",
+        "marks": 2
+       },
+       {
+        "criterion": "Margin and scope",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Differentiate simplex, half duplex and full duplex using suitable examples.",
+      "answer": "One-way broadcast; alternate-turn radio; simultaneous switched full-duplex Ethernet. Explain the direction property rather than serial/parallel transfer.",
+      "credits": [
+       {
+        "criterion": "Three correct definitions",
+        "marks": 3
+       },
+       {
+        "criterion": "Three suitable examples",
+        "marks": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 6,
+      "task": "Derive payload efficiency for UART 8N1 and calculate maximum payload rate at 9600 b/s with no gaps.",
+      "answer": "Total=1+8+1=10 line bits. Efficiency=.8 and useful rate=7680 b/s.",
+      "credits": [
+       {
+        "criterion": "Framing count",
+        "marks": 2
+       },
+       {
+        "criterion": "Efficiency derivation",
+        "marks": 2
+       },
+       {
+        "criterion": "Rate and units",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 8,
+      "task": "Encode data 1010 with CRC generator 1011. Explain the receiver test and one limitation.",
+      "answer": "Append three zeros and divide by XOR. Remainder 011; codeword 1010011. Valid-word division gives zero. Some multi-bit patterns remain undetected; CRC is not authentication.",
+      "credits": [
+       {
+        "criterion": "Degree and zero extension",
+        "marks": 2
+       },
+       {
+        "criterion": "XOR method",
+        "marks": 2
+       },
+       {
+        "criterion": "Remainder/codeword",
+        "marks": 2
+       },
+       {
+        "criterion": "Receiver test and limitation",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Map the seven OSI responsibilities to a four-layer Internet teaching model. Explain encapsulation at a routed Ethernet hop.",
+      "answer": "Upper OSI application/presentation/session functions map to Internet application responsibilities; transport, network/Internet and link/physical map accordingly. Router replaces link frame, decreases lifetime and normally retains endpoint IPs.",
+      "credits": [
+       {
+        "criterion": "Seven-layer responsibilities",
+        "marks": 4
+       },
+       {
+        "criterion": "Internet mapping",
+        "marks": 2
+       },
+       {
+        "criterion": "Forwarding changes",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "A 256000-byte flight window crosses an 80 ms RTT path. Derive its ideal throughput bound and name two additional limits.",
+      "answer": "8W/RTT=25.6 Mb/s. Link bottleneck, congestion window, loss or application supply can lower it.",
+      "credits": [
+       {
+        "criterion": "Formula",
+        "marks": 2
+       },
+       {
+        "criterion": "Result and units",
+        "marks": 2
+       },
+       {
+        "criterion": "Two limits",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Find network, broadcast and usable host range for 172.16.5.130/27. Explain how IPv6 resolves an on-link neighbour.",
+      "answer": "Network .128, broadcast .159, hosts .129–.158. IPv6 uses ICMPv6 Neighbor Solicitation/Advertisement rather than ARP.",
+      "credits": [
+       {
+        "criterion": "Prefix/block method",
+        "marks": 2
+       },
+       {
+        "criterion": "Network/broadcast",
+        "marks": 2
+       },
+       {
+        "criterion": "Host range",
+        "marks": 2
+       },
+       {
+        "criterion": "ND explanation",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Write the static route in each direction between LANs 192.168.1.0/24 and 192.168.2.0/24. Transit is 10.1.1.0/30 with R1 .1 and R2 .2.",
+      "answer": "R1: ip route 192.168.2.0 255.255.255.0 10.1.1.2. R2: ip route 192.168.1.0 255.255.255.0 10.1.1.1. Hosts also require local gateways.",
+      "credits": [
+       {
+        "criterion": "R1 destination and mask",
+        "marks": 1
+       },
+       {
+        "criterion": "R1 next hop",
+        "marks": 1
+       },
+       {
+        "criterion": "R2 destination and mask",
+        "marks": 1
+       },
+       {
+        "criterion": "R2 next hop",
+        "marks": 1
+       },
+       {
+        "criterion": "Host/gateway and return-path reasoning",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Explain atomic enrolment and duplicate suppression in a client-server registration system.",
+      "answer": "Enforce capacity and uniqueness within a transaction. Store a client-scoped operation key, matching payload and committed result atomically with the effect. Retries retrieve the original result; reject mismatched key reuse.",
+      "credits": [
+       {
+        "criterion": "Capacity/uniqueness",
+        "marks": 2
+       },
+       {
+        "criterion": "Transaction/concurrency",
+        "marks": 2
+       },
+       {
+        "criterion": "Key/result persistence",
+        "marks": 2
+       },
+       {
+        "criterion": "Retry/mismatch behaviour",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "For a 30-day service with 120 minutes downtime, compute availability. Describe two checks needed after restoring files.",
+      "answer": "Availability=99.722222 percent. Check bytes/hashes, access rights, application/database consistency and actual restoration time against objectives.",
+      "credits": [
+       {
+        "criterion": "Time denominator",
+        "marks": 1
+       },
+       {
+        "criterion": "Availability calculation",
+        "marks": 2
+       },
+       {
+        "criterion": "Two meaningful restore checks",
+        "marks": 2
+       },
+       {
+        "criterion": "RPO/RTO or scope",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Undergraduate Examination Paper B",
+  "total": 70,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "For bandwidth 1 MHz and SNR 10 dB derive the linear SNR and AWGN capacity bound. Explain why it is not promised throughput.",
+      "answer": "SNR=10. C=1e6log2(11)=3.4594316 Mb/s. It is an ideal bound with channel/coding assumptions; overhead and implementation matter.",
+      "credits": [
+       {
+        "criterion": "dB conversion",
+        "marks": 2
+       },
+       {
+        "criterion": "Capacity expression",
+        "marks": 2
+       },
+       {
+        "criterion": "Numeric result",
+        "marks": 2
+       },
+       {
+        "criterion": "Assumptions",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Compare parallel and serial transfer and distinguish bit from frame synchronisation.",
+      "answer": "Parallel uses several conductors within an interval; serial uses successive intervals per lane. Bit sync locates sampling instants; frame sync locates message boundaries.",
+      "credits": [
+       {
+        "criterion": "Transfer distinctions",
+        "marks": 3
+       },
+       {
+        "criterion": "Synchronisation distinctions",
+        "marks": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Construct a Huffman code for A=.5, B=.25, C=.125 and D=.125, calculate mean code length and account for metadata.",
+      "answer": "A=0 B=10 C=110 D=111 is valid. Mean=1.75 bits/symbol. Tree or lengths must be conveyed unless pre-shared, and total-size comparison includes them.",
+      "credits": [
+       {
+        "criterion": "Merging method",
+        "marks": 2
+       },
+       {
+        "criterion": "Valid prefix code",
+        "marks": 2
+       },
+       {
+        "criterion": "Mean",
+        "marks": 2
+       },
+       {
+        "criterion": "Metadata",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Explain a Hamming single-error syndrome and why an ordinary Hamming decoder can miscorrect two errors.",
+      "answer": "The syndrome is the XOR combination of error-position columns. A single error identifies one column; some double errors share a single-error syndrome.",
+      "credits": [
+       {
+        "criterion": "Syndrome construction",
+        "marks": 3
+       },
+       {
+        "criterion": "Single/multiple error distinction",
+        "marks": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Compare full-duplex Ethernet, Token Bus, Token Ring and FDDI. Identify historical systems accurately.",
+      "answer": "Full-duplex Ethernet has dedicated point-to-point directions. Token Bus has physical bus/logical order; Token Ring logical ring; FDDI timed-token fibre ring. The token legacy technologies are historical rather than present-day default campus choices.",
+      "credits": [
+       {
+        "criterion": "Four accurate descriptions",
+        "marks": 6
+       },
+       {
+        "criterion": "Historical/current distinction",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Trace switch learning for A-to-B on port 1 and B-to-A on port 2 with an initially empty VLAN table.",
+      "answer": "Learn A/1 and flood unknown B. Learn B/2 and forward reply to port 1. Later known unicast forwards only to the learned permitted port.",
+      "credits": [
+       {
+        "criterion": "First source update",
+        "marks": 2
+       },
+       {
+        "criterion": "Flooding scope",
+        "marks": 2
+       },
+       {
+        "criterion": "Reply and final state",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Allocate 192.168.80.0/24 for total host demands 90,40 and 20, including gateways. Prove non-overlap.",
+      "answer": "Use .0/25, .128/26, .192/27. Capacities 126,62,30; intervals 0–127,128–191,192–223. Reserve .224/27.",
+      "credits": [
+       {
+        "criterion": "Size choices",
+        "marks": 3
+       },
+       {
+        "criterion": "Aligned networks",
+        "marks": 2
+       },
+       {
+        "criterion": "Host capacities",
+        "marks": 1
+       },
+       {
+        "criterion": "Non-overlap/reserve",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Compare RIP and OSPF metrics and explain the effect of a passive OSPF access interface.",
+      "answer": "RIP uses hop count; OSPF uses configured cost and link state. Passive OSPF interface sends no hellos or forms adjacency there but its connected network can remain advertised as a stub.",
+      "credits": [
+       {
+        "criterion": "Metrics",
+        "marks": 2
+       },
+       {
+        "criterion": "Protocol knowledge",
+        "marks": 2
+       },
+       {
+        "criterion": "Passive interface behaviour",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 5,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 8,
+      "task": "Design a layered diagnosis for a service that works on localhost but fails remotely.",
+      "answer": "Check listener/bind, host address/route, client and return routes, host/intermediate policy, protocol and authentication. Verify one hypothesis at a time and preserve authorised access.",
+      "credits": [
+       {
+        "criterion": "Listener/bind",
+        "marks": 2
+       },
+       {
+        "criterion": "Routes and return path",
+        "marks": 2
+       },
+       {
+        "criterion": "Policy/protocol",
+        "marks": 2
+       },
+       {
+        "criterion": "Evidence/retest",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "task": "Throughput trials are 18,19,20,21,22 Mb/s. Compute mean and sample standard deviation and state a threat to validity.",
+      "answer": "Mean=20 Mb/s; s=sqrt(2.5)=1.581139 Mb/s. Background load, dependent runs, caches or resource differences can confound comparisons.",
+      "credits": [
+       {
+        "criterion": "Mean",
+        "marks": 2
+       },
+       {
+        "criterion": "Sample variance/SD",
+        "marks": 3
+       },
+       {
+        "criterion": "Threat",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Postgraduate Analytical Examination",
+  "total": 100,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 15,
+      "task": "Derive a stop-and-wait goodput model including useful payload, independent attempt success s and distinct successful and failed cycle times T_s and T_f. Evaluate P=8000 bits, s=.9, T_s=.02 s, T_f=.05 s.",
+      "answer": "Expected failures before success=(1−s)/s. Expected time=T_s+((1−s)/s)T_f=.0255556 s. G=P/expected_time≈313043.48 b/s. Equivalent renewal form P*s/(s*T_s+(1−s)*T_f).",
+      "credits": [
+       {
+        "criterion": "Model/assumptions",
+        "marks": 3
+       },
+       {
+        "criterion": "Geometric expected failures",
+        "marks": 4
+       },
+       {
+        "criterion": "Expected time",
+        "marks": 3
+       },
+       {
+        "criterion": "Goodput",
+        "marks": 3
+       },
+       {
+        "criterion": "Limitations",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "task": "Critique the use of independent errors for a burst-noise link and propose a validation experiment.",
+      "answer": "Use burst-correlated traces or a defined state model, compare failure clustering and retries against the iid model, keep offered load fixed, report uncertainty and model mismatch.",
+      "credits": [
+       {
+        "criterion": "Error correlation",
+        "marks": 3
+       },
+       {
+        "criterion": "Alternative model",
+        "marks": 3
+       },
+       {
+        "criterion": "Experiment/control",
+        "marks": 2
+       },
+       {
+        "criterion": "Uncertainty",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 15,
+      "task": "Use linear algebra over GF(2) to derive syndrome dependence on error, then justify the minimum-distance correction bound.",
+      "answer": "With c=uG and GH^T=0, r=c+e gives rH^T=eH^T. Disjoint radius-t balls require 2t<d_min, so t<=floor((d_min−1)/2). State decoder and detection limits.",
+      "credits": [
+       {
+        "criterion": "Field/matrices",
+        "marks": 3
+       },
+       {
+        "criterion": "Syndrome derivation",
+        "marks": 5
+       },
+       {
+        "criterion": "Distance argument",
+        "marks": 5
+       },
+       {
+        "criterion": "Scope",
+        "marks": 2
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "task": "Derive metadata and serial-time break-even conditions for a compressor and distinguish adaptive Huffman from DEFLATE dynamic blocks.",
+      "answer": "n>H0/(b−l) for b>l. Time benefit requires R<(1−f)S/(Tc+Td). Adaptive per-symbol state differs from block-specific code descriptions.",
+      "credits": [
+       {
+        "criterion": "Size condition",
+        "marks": 3
+       },
+       {
+        "criterion": "Time condition",
+        "marks": 3
+       },
+       {
+        "criterion": "Terminology",
+        "marks": 2
+       },
+       {
+        "criterion": "Assumptions",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 15,
+      "task": "For nonnegative graph edges R1–R2=2, R2–R4=2, R1–R3=1, R3–R4=5, derive baseline and post R2–R4 failure paths. State why this is not an OSPF validation.",
+      "answer": "Baseline R1–R2–R4 cost4. After failure R1–R3–R4 cost6. Show relaxation. Graph shortest path omits adjacency, flooding, area rules, timers and packet formats.",
+      "credits": [
+       {
+        "criterion": "Relaxation method",
+        "marks": 4
+       },
+       {
+        "criterion": "Baseline",
+        "marks": 3
+       },
+       {
+        "criterion": "Failure result",
+        "marks": 3
+       },
+       {
+        "criterion": "Protocol/model distinction",
+        "marks": 5
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "task": "Design a probe-based convergence experiment that avoids pseudoreplication.",
+      "answer": "Define failure time and service criterion, repeat independent failure runs, state probe resolution and correlated samples, preserve all runs and confidence assumptions.",
+      "credits": [
+       {
+        "criterion": "Event/criterion",
+        "marks": 3
+       },
+       {
+        "criterion": "Replication",
+        "marks": 3
+       },
+       {
+        "criterion": "Resolution",
+        "marks": 2
+       },
+       {
+        "criterion": "Reporting",
+        "marks": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 15,
+      "task": "Design a durable, concurrent idempotent payment service and a recovery acceptance test.",
+      "answer": "Use client-scoped unique operation key, payload digest, transactionally persisted effect/result and appropriate locks/constraints. Test concurrent duplicate, mismatched reuse, crash before/after commit and restore to isolated target; verify bytes, database consistency, permissions and objectives.",
+      "credits": [
+       {
+        "criterion": "Data model",
+        "marks": 4
+       },
+       {
+        "criterion": "Atomicity/concurrency",
+        "marks": 4
+       },
+       {
+        "criterion": "Failure cases",
+        "marks": 4
+       },
+       {
+        "criterion": "Recovery evidence",
+        "marks": 3
+       }
+      ]
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "task": "Paired improvements are 1,2,1,2,4 Mb/s. Calculate mean, sample SD and 95 percent mean interval using t(.975,4)=2.776445. Interpret cautiously.",
+      "answer": "Mean2; s=sqrt(1.5)=1.224745; SE=.5477226; half-width1.520721; interval approximately [.47928,3.52072] Mb/s. Synthetic independent approximately normal paired differences are assumptions; individual outcomes are not guaranteed.",
+      "credits": [
+       {
+        "criterion": "Mean/SD",
+        "marks": 3
+       },
+       {
+        "criterion": "SE/interval",
+        "marks": 4
+       },
+       {
+        "criterion": "Assumptions/interpretation",
+        "marks": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Practical Examination",
+  "total": 20,
+  "questions": [
+   {
+    "number": 1,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 5,
+      "task": "Build two VLANs on a compatible simulator switch. Assign two hosts each, show same-VLAN success and initial cross-VLAN isolation. Submit port and address tables.",
+      "answer": "Correct VLAN creation and access membership, aligned distinct subnet addresses, successful local tests and failed initial routed tests with explanation.",
+      "credits": [
+       {
+        "criterion": "Topology and mapping",
+        "marks": 1
+       },
+       {
+        "criterion": "VLAN membership",
+        "marks": 1
+       },
+       {
+        "criterion": "Address plan",
+        "marks": 1
+       },
+       {
+        "criterion": "Positive test evidence",
+        "marks": 1
+       },
+       {
+        "criterion": "Negative test explanation",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 2,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 5,
+      "task": "Add an authorised Layer 3 path using the supplied lab model. Demonstrate remote LAN access and inspect route and neighbour state.",
+      "answer": "Correct supported gateways and routing, forward and return reachability, route-table and neighbour evidence with genuine screenshots from the students chosen simulator.",
+      "credits": [
+       {
+        "criterion": "Gateway/interfaces",
+        "marks": 1
+       },
+       {
+        "criterion": "Routing",
+        "marks": 1
+       },
+       {
+        "criterion": "Return path",
+        "marks": 1
+       },
+       {
+        "criterion": "Connectivity evidence",
+        "marks": 1
+       },
+       {
+        "criterion": "State interpretation",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 3,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 5,
+      "task": "Run CRC checks on a valid frame and deliberately corrupted frames. Explain the finite test scope.",
+      "answer": "Use stated generator, valid zero remainder and detected specified changes, preserve source and result log, acknowledge undetected patterns and no authentication guarantee.",
+      "credits": [
+       {
+        "criterion": "Implementation",
+        "marks": 1
+       },
+       {
+        "criterion": "Valid check",
+        "marks": 1
+       },
+       {
+        "criterion": "Corruption tests",
+        "marks": 1
+       },
+       {
+        "criterion": "Reproducible log",
+        "marks": 1
+       },
+       {
+        "criterion": "Limits",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "number": 4,
+    "parts": [
+     {
+      "part": "a",
+      "marks": 5,
+      "task": "Diagnose one instructor-inserted fault and demonstrate recovery of a synthetic teaching file.",
+      "answer": "Record symptom and hypothesis, isolate and fix the actual fault, retest policy, restore and verify the teaching file with safe handling.",
+      "credits": [
+       {
+        "criterion": "Evidence-led diagnosis",
+        "marks": 2
+       },
+       {
+        "criterion": "Fix/retest",
+        "marks": 1
+       },
+       {
+        "criterion": "Restore verification",
+        "marks": 1
+       },
+       {
+        "criterion": "Documentation/safe practice",
+        "marks": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2142 @@
+[
+ {
+  "id": "UG1.1",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Calculate payload traffic for 25 sensors sending 240 bytes every two seconds.",
+  "guidance": "25 × 240 × 8 / 2 = 24,000 b/s. Add overhead and burst allowance before selecting a link."
+ },
+ {
+  "id": "UG1.2",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Calculate the size of a 640 by 480 image with 24 bits per pixel, without compression.",
+  "guidance": "640 × 480 × 24 = 7,372,800 bits = 921,600 bytes. This excludes headers and row padding."
+ },
+ {
+  "id": "UG1.3",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "A 2,000-byte packet crosses a 20 Mb/s link and 100 km of fibre at 2 × 10^8 m/s. Find transmission and propagation delay.",
+  "guidance": "Transmission is 16,000 / 20,000,000 = 0.8 ms; propagation is 100,000 / 200,000,000 = 0.5 ms; total is 1.3 ms under the assumptions."
+ },
+ {
+  "id": "UG1.4",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Compare a star with a full mesh for six devices, including cable counts.",
+  "guidance": "A six-node star uses six endpoint-to-centre links if the centre is an additional switch. A full mesh among the six devices uses 6 × 5 / 2 = 15 links. Mesh improves path redundancy but requires more interfaces and management."
+ },
+ {
+  "id": "UG1.5",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Design a ten-PC teaching LAN with a printer and local file server. Explain the role of each device.",
+  "guidance": "A suitable solution uses a 16-port switch for 12 endpoints and a router uplink, unique addresses, a shared subnet, a server with access controls and backup, and a router for external networks. The switch forwards local frames; the router forwards packets between networks."
+ },
+ {
+  "id": "PG1.1",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive an average-rate and worst-burst bound for heterogeneous periodic sensors.",
+  "guidance": "Use sum 8(b+h)/T for average, specify phases and maximum simultaneous records for burst, compare with service over the observation interval, and state why independence does not itself guarantee a hard delay bound."
+ },
+ {
+  "id": "PG1.2",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Analyse store-and-forward delay on unequal-rate links and identify the bottleneck.",
+  "guidance": "Sum serialization and propagation for last-bit delay. For sustained streams identify minimum link service rate, account for cross-traffic and distinguish throughput from first-packet completion."
+ },
+ {
+  "id": "PG1.3",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "A 15 Mb/s burst meets a 9 Mb/s service for 80 ms. Find buffer and drain time at subsequent 3 Mb/s arrivals.",
+  "guidance": "Backlog=480,000 bits=60,000 bytes. Net drain is 6 Mb/s, so drain time is 0.08 s. State initially empty queue and fluid approximation."
+ },
+ {
+  "id": "PG1.4",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Design a capacity study that tests whether observed source averages support an availability promise.",
+  "guidance": "Collect burst distributions, outages, dependencies and deadline failures. Stress simultaneous peaks and failure states. An average alone cannot establish an availability guarantee."
+ },
+ {
+  "id": "PG1.5",
+  "chapter": 1,
+  "chapter_title": "Foundations of Data Communication",
+  "clos": [
+   "CLO1",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Assess whether a full mesh is a cost-effective reliability improvement for eight endpoints.",
+  "guidance": "28 endpoint links versus eight links to an additional star switch. Compare interface cost, path-control complexity and shared failure domains; quantify reliability only with explicit component assumptions."
+ },
+ {
+  "id": "UG2.1",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Give an application for each directional mode and justify it.",
+  "guidance": "A one-way telemetry broadcast is simplex; a push-to-talk radio is half duplex; a suitable switched Ethernet link is full duplex. The determining property is whether simultaneous reverse transmission is supported."
+ },
+ {
+  "id": "UG2.2",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "A 64-state modulation sends 5,000 symbols/s. Find the raw bit rate.",
+  "guidance": "log2(64) = 6 bits/symbol; 5,000 × 6 = 30,000 b/s before coding."
+ },
+ {
+  "id": "UG2.3",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Convert a 20 dB signal-to-noise ratio to a linear ratio and compute capacity for B = 1 MHz.",
+  "guidance": "S/N = 10^(20/10) = 100. C = 1,000,000 log2(101) ≈ 6.658 Mb/s. It is an idealised capacity bound."
+ },
+ {
+  "id": "UG2.4",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Use the noiseless Nyquist expression for B = 4 kHz and M = 4. State its limitation.",
+  "guidance": "R = 2 × 4,000 × log2(4) = 16,000 b/s. The expression assumes an ideal noiseless band-limited channel and does not establish practical error performance."
+ },
+ {
+  "id": "UG2.5",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Propose media for desktop links, a 1 km campus backbone and a mobile handheld device.",
+  "guidance": "Use suitably rated twisted pair for ordinary short desktop connections, supported fibre and optics for the campus backbone, and planned wireless coverage for mobility. Specify environmental and security requirements as well as rate."
+ },
+ {
+  "id": "PG2.1",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the SNR necessary for a target spectral efficiency of 6 bits/s/Hz.",
+  "guidance": "S/N>=2^6−1=63. SNR_dB>=10log10(63)=17.9934 dB under AWGN assumptions; implementation overhead and finite coding remain outside the bound."
+ },
+ {
+  "id": "PG2.2",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Compare a four-state and sixteen-state modem at fixed bandwidth and noise.",
+  "guidance": "Nyquist gives 4B and 8B b/s respectively, but Shannon imposes the same noise-dependent ceiling. Discuss symbol separation and error probability rather than treating more states as free capacity."
+ },
+ {
+  "id": "PG2.3",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Explain why 20log10 voltage ratio can conflict with 10log10 power ratio.",
+  "guidance": "They agree only when the voltage-to-power relationship uses equal impedances and appropriate RMS values. Otherwise compute power explicitly from voltage and impedance."
+ },
+ {
+  "id": "PG2.4",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Design a sensitivity study for uncertain SNR.",
+  "guidance": "Specify the distribution or interval, convert dB samples to linear values, calculate nonlinear capacity for each sample, and avoid substituting mean dB into a claim about mean capacity without checking the bias."
+ },
+ {
+  "id": "PG2.5",
+  "chapter": 2,
+  "chapter_title": "Signals Transmission Media and Communication Modes",
+  "clos": [
+   "CLO1",
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Evaluate whether a capacity calculation justifies buying a higher-order radio.",
+  "guidance": "Check actual spectrum, coding, antenna, interference, fade margin, regulatory and device constraints. Capacity is an upper bound and cannot supply a product-specific recommendation by itself."
+ },
+ {
+  "id": "UG3.1",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Find efficiency and payload rate for 7E1 at 19,200 b/s.",
+  "guidance": "7E1 uses one start, seven data, one parity and one stop bit: ten bits. Efficiency = 70 percent; payload rate = 13,440 b/s and character rate = 1,920/s."
+ },
+ {
+  "id": "UG3.2",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Find efficiency for 512 payload bytes and 32 overhead bytes.",
+  "guidance": "512/544 = 94.1176 percent. If the overhead assumption excludes physical coding or interframe gaps, state that limitation."
+ },
+ {
+  "id": "UG3.3",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "A 10 Mb/s path has a 50 ms RTT. Calculate the bandwidth-delay product in bytes.",
+  "guidance": "10,000,000 × 0.05 = 500,000 bits = 62,500 bytes. This estimates required in-flight capacity under the stated RTT."
+ },
+ {
+  "id": "UG3.4",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "For 2,000-byte frames, R = 2 Mb/s and RTT = 32 ms excluding frame transmission, find stop-and-wait utilisation.",
+  "guidance": "Frame time = 16,000/2,000,000 = 8 ms. Utilisation = 8/(8 + 32) = 20 percent, ignoring ACK duration and errors."
+ },
+ {
+  "id": "UG3.5",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Explain how bit synchronisation differs from frame synchronisation and diagnose repeated UART framing errors.",
+  "guidance": "Bit synchronisation determines sampling instants; frame synchronisation locates message boundaries. Check baud rate, stop-bit setting, voltage levels, common reference and noise. A framing error is not proof of incorrect parity."
+ },
+ {
+  "id": "PG3.1",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive UART goodput including parity, stop bits and a variable idle interval.",
+  "guidance": "Use total elapsed time per character and useful bits, then average durations appropriately for a random gap. Ratio of expectations describes a renewal long-run rate under its conditions, rather than averaging instantaneous ratios indiscriminately."
+ },
+ {
+  "id": "PG3.2",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "For 1000-byte frames at 2 Mb/s and D=16 ms, find U with a 20-byte ACK at 1 Mb/s.",
+  "guidance": "T=4 ms, ACK=0.16 ms, cycle=20.16 ms, U=19.8413 percent. Required ideal integer window=ceil(20.16/4)=6."
+ },
+ {
+  "id": "PG3.3",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Derive a useful-delivery expression that includes frame-error probability.",
+  "guidance": "Under independent bit errors use s=(1−p)^n. Under fixed-duration retry cycles expected attempts=1/s and G=payload_bits×s/T_cycle. If failures wait for a different timeout, use separate successful and failed cycle durations."
+ },
+ {
+  "id": "PG3.4",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Explain why larger frames can improve and then reduce goodput.",
+  "guidance": "Headers amortise as payload rises, but serialization delay and error exposure increase. Form an explicit G(n) and compare its derivative or a constrained integer search under the channel model."
+ },
+ {
+  "id": "PG3.5",
+  "chapter": 3,
+  "chapter_title": "Serial Transmission Synchronisation and Efficiency",
+  "clos": [
+   "CLO2",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Specify a timing experiment that separates clock drift from framing mismatch.",
+  "guidance": "Hold rate and framing settings fixed, collect transition timing, estimate relative clock error, and vary one setting. Record voltage compatibility and noise before assigning causality."
+ },
+ {
+  "id": "UG4.1",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "List the seven OSI layers from lowest to highest and state a responsibility of each.",
+  "guidance": "Physical signals; data link frames and local delivery; network routed packets; transport process communication; session dialogue management; presentation representation; application network application services. The model does not require seven executable components."
+ },
+ {
+  "id": "UG4.2",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Map DNS, UDP, IPv6 and Ethernet to a four-layer Internet model.",
+  "guidance": "DNS is application, UDP transport, IPv6 Internet and Ethernet link. A five-layer model splits the last category into link and physical responsibilities."
+ },
+ {
+  "id": "UG4.3",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Compute payload efficiency for 800 data bytes, 40 transport/network bytes and 18 link bytes.",
+  "guidance": "800/(800 + 40 + 18) = 93.2401 percent under the specified accounting."
+ },
+ {
+  "id": "UG4.4",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Explain what changes at each normal routed Ethernet hop.",
+  "guidance": "The link frame and local next-hop MAC addresses change. The IPv4 TTL or IPv6 Hop Limit decreases; the IPv4 header checksum is updated. Ordinary forwarding retains endpoint IP addresses; NAT and tunnelling require separate treatment."
+ },
+ {
+  "id": "UG4.5",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Distinguish service, interface and protocol using a transport example.",
+  "guidance": "A transport service might promise an ordered byte stream. The socket API is a local interface used to request it. TCP messages and state transitions implement the peer protocol."
+ },
+ {
+  "id": "PG4.1",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive fragmentation layout for a 3020-byte IPv4 datagram with 20-byte header and MTU 1000.",
+  "guidance": "Payload 3000; nonfinal payload 976. Pieces 976,976,976,72; offsets 0,122,244,366; total lengths 996,996,996,92; MF=1,1,1,0."
+ },
+ {
+  "id": "PG4.2",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "A message needs five independently delivered fragments with s=0.99 each. Find success and interpret.",
+  "guidance": "Success=0.99^5≈0.95099005. This is an illustrative independence model, not evidence of actual correlated path loss."
+ },
+ {
+  "id": "PG4.3",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Build an overhead model for a tunnel and show how double counting occurs.",
+  "guidance": "Declare whether MTU refers to inner or outer packet, add outer headers once, include security padding and calculate the inner maximum. Distinguish link overhead from IP MTU."
+ },
+ {
+  "id": "PG4.4",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Assess whether OSI layer mapping proves interoperability.",
+  "guidance": "It does not. Define wire formats, protocol versions, options, state transitions and service contracts. Test implementation pairs and distinguish conceptual responsibilities from protocol identity."
+ },
+ {
+  "id": "PG4.5",
+  "chapter": 4,
+  "chapter_title": "Protocols OSI and TCP IP Architecture",
+  "clos": [
+   "CLO3",
+   "CLO5"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Design a capture experiment that validates header accounting.",
+  "guidance": "Declare capture point and offload settings, inspect reported and captured lengths, note removed FCS/preamble and compare with the exact layer boundary used in the calculation."
+ },
+ {
+  "id": "UG5.1",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "After an initial SYN with sequence 700, what ACK acknowledges that SYN?",
+  "guidance": "ACK 701, because SYN occupies one sequence number."
+ },
+ {
+  "id": "UG5.2",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Find the ideal window-limited rate for 256,000 bytes and RTT 80 ms.",
+  "guidance": "256,000 × 8 / 0.08 = 25,600,000 b/s, or 25.6 Mb/s, before other constraints."
+ },
+ {
+  "id": "UG5.3",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Explain flow control versus congestion control.",
+  "guidance": "Flow control limits sending to receiver capacity; congestion control responds to network conditions. A sender must respect both."
+ },
+ {
+  "id": "UG5.4",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Why can one recv call return half of a complete TCP message? Propose framing.",
+  "guidance": "TCP exposes bytes rather than records; segmentation and buffering can split reads. Use a validated length prefix and a read loop, or an unambiguous escaped delimiter grammar."
+ },
+ {
+  "id": "UG5.5",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "A UDP telemetry system loses packets. Propose sequence, timing and rate controls without retransmitting stale measurements.",
+  "guidance": "Include source ID, monotonically increasing sequence number and timestamp. Detect gaps and duplicates, discard expired samples, constrain the sending rate and report measured loss. If a critical alarm requires acknowledgement, define a separate bounded retry policy."
+ },
+ {
+  "id": "PG5.1",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the flight-size requirement for 250 Mb/s and RTT 40 ms.",
+  "guidance": "W=250e6×.04/8=1,250,000 bytes. State no-loss/full-pipeline assumptions and distinguish a configured receive window from actual congestion-limited flight."
+ },
+ {
+  "id": "PG5.2",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Compute first-sample RTT state for R=80 ms, G=1 ms.",
+  "guidance": "SRTT=80 ms, RTTVAR=40 ms, raw RTO=240 ms. Apply the RFC recommendation to obtain at least 1 s; discuss backoff separately."
+ },
+ {
+  "id": "PG5.3",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Why does update order matter in RTTVAR computation?",
+  "guidance": "The deviation uses the old SRTT. Updating SRTT first changes the absolute error and underestimates this example deviation. Show both sequences and tie the correct one to the specification."
+ },
+ {
+  "id": "PG5.4",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Design a TCP message-framing fuzz test.",
+  "guidance": "Vary short headers, split payloads, zero/oversize lengths, early EOF and invalid encodings with bounded memory and timeouts. A full transport stream is not an application grammar validator."
+ },
+ {
+  "id": "PG5.5",
+  "chapter": 5,
+  "chapter_title": "Transport Protocols Session Services and Reliable Delivery",
+  "clos": [
+   "CLO3",
+   "CLO6",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Analyse a timeout after a committed transaction.",
+  "guidance": "Distinguish server commit from response delivery. Use durable client-scoped operation identity, payload matching and status retrieval, and test duplicate suppression under restart and concurrency."
+ },
+ {
+  "id": "UG6.1",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Append even parity to 1110100 and give an undetected two-bit corruption.",
+  "guidance": "1110100 has four ones, so append 0: 11101000. Flipping the first two bits gives 00101000, still with even parity; the corruption is undetected."
+ },
+ {
+  "id": "UG6.2",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Find the CRC codeword for data 1010 and generator 1011.",
+  "guidance": "Divide 1010000 by 1011. The remainder is 011; codeword 1010011 divides with zero remainder."
+ },
+ {
+  "id": "UG6.3",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "A linear block code has n = 15, k = 11 and d_min = 3. Find rate and guaranteed correction.",
+  "guidance": "Rate = 11/15 ≈ 0.7333. d_min = 3 guarantees single-error correction or up to two-error detection."
+ },
+ {
+  "id": "UG6.4",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "For a 4-bit sequence field, state the common maximum Go-Back-N and symmetric Selective Repeat windows.",
+  "guidance": "Go-Back-N: 15 frames; symmetric Selective Repeat: 8 frames, under the standard sequence-space assumptions."
+ },
+ {
+  "id": "UG6.5",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "A 16-bit ones-complement checksum covers words 0x1234 and 0xF234. Compute the checksum.",
+  "guidance": "0x1234 + 0xF234 = 0x10468. Wrap carry: 0x0468 + 1 = 0x0469. Complement within 16 bits: 0xFB96. Adding it gives 0xFFFF after carry handling."
+ },
+ {
+  "id": "PG6.1",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Prove the unique-decoding bound from disjoint Hamming balls.",
+  "guidance": "Use the triangle inequality: if one received word lies within t of two codewords then their distance is at most 2t. Requiring 2t<d_min prevents this. Explain the converse ambiguity at larger radii."
+ },
+ {
+  "id": "PG6.2",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Show that a linear-code syndrome is independent of the transmitted codeword.",
+  "guidance": "rH^T=(c+e)H^T=cH^T+eH^T=eH^T. State the GF(2) field and GH^T=0; give a single-error column interpretation."
+ },
+ {
+  "id": "PG6.3",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Derive the probability of delivery within k ARQ attempts.",
+  "guidance": "P(all fail)=(1−s)^k under independent identical attempts. Therefore P(delivery)=1−(1−s)^k. Correlated channel errors and retry limits change the observation model."
+ },
+ {
+  "id": "PG6.4",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Explain why CRC division passing is insufficient for cryptographic integrity.",
+  "guidance": "An attacker can modify data and recompute a public CRC. A zero remainder certifies membership in a code, not authorised origin. Use suitable authenticated cryptographic protection where required."
+ },
+ {
+  "id": "PG6.5",
+  "chapter": 6,
+  "chapter_title": "Error Detection Forward Correction and Feedback Control",
+  "clos": [
+   "CLO4",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Design an exhaustive Hamming test with an explicit scope.",
+  "guidance": "Encode all 16 data words and flip each of seven positions for 112 single-bit tests. Add double-error cases to demonstrate limitations; do not treat finite tests of one length as proof for other codes."
+ },
+ {
+  "id": "UG7.1",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Construct a Huffman code for probabilities 0.4, 0.3, 0.2, 0.1 and find its mean length.",
+  "guidance": "Combine 0.1+0.2=0.3, then the two 0.3 nodes into 0.6, then 0.4+0.6. One code is A=0, B=10, C=111, D=110. Mean length = 0.4 + 0.6 + 0.6 + 0.3 = 1.9 bits/symbol. Tied choices can change codewords."
+ },
+ {
+  "id": "UG7.2",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Encode ABCD with A=0, B=10, C=110, D=111.",
+  "guidance": "0|10|110|111 = 010110111. Verify by prefix decoding to the original four symbols."
+ },
+ {
+  "id": "UG7.3",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Compute CR and saving for 12,000 original bits and 7,500 compressed bits including headers.",
+  "guidance": "CR = 12,000/7,500 = 1.6. Saving = 1 − 7,500/12,000 = 37.5 percent."
+ },
+ {
+  "id": "UG7.4",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "A model needs 400 header bits, raw symbols need 8 bits, and encoded symbols average 5 bits. Find the smallest message that becomes shorter.",
+  "guidance": "5n + 400 < 8n gives n > 133.333, so 134 symbols is the smallest integer with a reduction."
+ },
+ {
+  "id": "UG7.5",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Distinguish static Huffman, per-symbol adaptive Huffman and DEFLATE dynamic Huffman blocks.",
+  "guidance": "Static codes use a fixed model for the message; adaptive schemes update a shared model after each symbol; DEFLATE dynamic blocks transmit block code descriptions. The term dynamic alone is ambiguous."
+ },
+ {
+  "id": "PG7.1",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the header break-even rule including the strict integer boundary.",
+  "guidance": "Start from nl+H_0<nb and solve n>H_0/(b−l). Use floor plus one; when b<=l explain why no positive n helps under this model."
+ },
+ {
+  "id": "PG7.2",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Find entropy for probabilities .5,.25,.125,.125 and assess Huffman optimality.",
+  "guidance": "H=1.75 bits/symbol. Lengths 1,2,3,3 give L=1.75 and Kraft sum .5+.25+.125+.125=1. Equality holds for this dyadic distribution."
+ },
+ {
+  "id": "PG7.3",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Explain adaptive-model desynchronisation after one corrupted symbol.",
+  "guidance": "Encoder and decoder may update different trees, changing later code interpretation. Add bounded blocks, error checks and reset points, and quantify their overhead."
+ },
+ {
+  "id": "PG7.4",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Propose a fair static versus adaptive coding benchmark.",
+  "guidance": "Use the same input bytes, account for all metadata and resets, measure encoded size and elapsed computation, and include changing distributions and short messages. Verify round-trip correctness first."
+ },
+ {
+  "id": "PG7.5",
+  "chapter": 7,
+  "chapter_title": "Lossless Compression Huffman and Adaptive Coding",
+  "clos": [
+   "CLO4",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "For a 40 Mb object, f=.6 and total coding time .2 s, derive break-even rate.",
+  "guidance": "Saved bits=.4×40=16 Mb. Threshold=16/.2=80 Mb/s. State serial processing and no extra transfer overhead."
+ },
+ {
+  "id": "UG8.1",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Explain why full-duplex switched Ethernet does not use CSMA/CD.",
+  "guidance": "Each point-to-point direction has dedicated transmission resources, so shared-medium contention and collision detection are unnecessary. This differs from a historical hub segment."
+ },
+ {
+  "id": "UG8.2",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Calculate wire-time payload efficiency for 1,000 payload bytes with 18 frame overhead bytes, 8 preamble bytes and 12 gap byte-times.",
+  "guidance": "1,000/(1,000+18+8+12) = 96.3391 percent under the stated assumptions."
+ },
+ {
+  "id": "UG8.3",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "A switch learns source C on port 3 and later source C on port 5. What can it infer and update?",
+  "guidance": "It may update C to port 5 because the source appears to have moved. A loop, duplicate address or malicious activity can produce similar symptoms; investigate repeated flapping."
+ },
+ {
+  "id": "UG8.4",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Compare Token Bus, Token Ring and FDDI without treating them as current Ethernet standards.",
+  "guidance": "Token Bus uses a physical bus and logical token order; Token Ring uses a logical ring; FDDI uses a timed-token fibre-ring architecture with resilience features. They are studied as historical alternatives."
+ },
+ {
+  "id": "UG8.5",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Design three VLANs for students, staff and server management and state one permitted and one prohibited flow.",
+  "guidance": "Use separate subnets for each VLAN and routed gateways. Permit student HTTPS access to an approved learning service; prohibit student access to switch management. A firewall or ACL must enforce this policy."
+ },
+ {
+  "id": "PG8.1",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive Ethernet efficiency with padding and compare short and long payloads.",
+  "guidance": "Use max(payload,46) for ordinary untagged minimum data field under the chosen model, add defined overhead and count useful original payload only. State tag and coding assumptions."
+ },
+ {
+  "id": "PG8.2",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Show why a switch should learn from source rather than destination on first arrival.",
+  "guidance": "The ingress port directly reveals where the source was heard. A destination field alone does not reveal a reachable egress port. Trace empty-table learning and a reply."
+ },
+ {
+  "id": "PG8.3",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Derive an eight-station token wait bound with h=2 ms and τ=.6 ms.",
+  "guidance": "Nh+τ=16.6 ms under bounded holds and no failures. Application completion also includes transmission, propagation and possible later queues."
+ },
+ {
+  "id": "PG8.4",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Assess an unprotected redundant Layer 2 loop.",
+  "guidance": "Explain repeated flooding, duplicated frames and MAC flapping. Add an appropriate loop-control design and validate recovery rather than simply adding a cable."
+ },
+ {
+  "id": "PG8.5",
+  "chapter": 8,
+  "chapter_title": "Local Area Networks Medium Access and Metropolitan Networks",
+  "clos": [
+   "CLO5",
+   "CLO6"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Design a VLAN isolation falsification test.",
+  "guidance": "Define allowed/prohibited sources, destinations and services, inspect trunks and gateways, test both address families and log unexpected permits. VLAN membership alone is not complete security policy."
+ },
+ {
+  "id": "UG9.1",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Find the network, broadcast and host range for 172.16.5.130/27.",
+  "guidance": "Block size 32: network 172.16.5.128, broadcast .159, usable .129–.158, 30 conventional hosts."
+ },
+ {
+  "id": "UG9.2",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Allocate a /24 to groups needing 60, 30 and 12 total host addresses. Give aligned non-overlapping blocks.",
+  "guidance": "For 192.168.60.0/24, one solution is .0/26 with 62 hosts, .64/27 with 30 and .96/28 with 14. The requirement already includes gateways; otherwise add them before allocating."
+ },
+ {
+  "id": "UG9.3",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Expand 2001:db8:10::5 into eight groups.",
+  "guidance": "2001:0db8:0010:0000:0000:0000:0000:0005. The double colon represents four zero groups here."
+ },
+ {
+  "id": "UG9.4",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Why does an IPv6 host not send ARP to find its neighbour?",
+  "guidance": "IPv6 Neighbor Discovery uses ICMPv6 messages and multicast; ARP is the IPv4 neighbour-resolution protocol."
+ },
+ {
+  "id": "UG9.5",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "A host can ping its local peer but not any remote subnet. Identify three configuration checks and the order of reasoning.",
+  "guidance": "Check mask/prefix and route selection, then default-gateway address and reachability, then the routers onward and return routes plus policy. Same-subnet success narrows the fault but does not prove the gateway is configured correctly."
+ },
+ {
+  "id": "PG9.1",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the smallest conventional IPv4 subnet for 125 hosts including a gateway.",
+  "guidance": "Need 2^h−2>=125, so h=7 and /25 gives 126. A /26 gives 62. State whether the demand already includes infrastructure."
+ },
+ {
+  "id": "PG9.2",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Allocate a /24 for 100,50,25 hosts and prove non-overlap.",
+  "guidance": "Use .0/25, .128/26 and .192/27 with intervals 0–127,128–191,192–223. Remaining .224/27 is separate. Show usable capacities 126,62,30."
+ },
+ {
+  "id": "PG9.3",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "How many /64s are in an IPv6 /52?",
+  "guidance": "2^(64−52)=4096. Keep prefix counts distinct from interface-address counts and explain ordinary LAN /64 use."
+ },
+ {
+  "id": "PG9.4",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Explain why blocking all ICMPv6 can break a dual-stack design.",
+  "guidance": "Neighbor Discovery and packet-too-big feedback depend on ICMPv6. Build message-specific policy and verify needed functions instead of blanket blocking."
+ },
+ {
+  "id": "PG9.5",
+  "chapter": 9,
+  "chapter_title": "IPv4 IPv6 and Subnet Design",
+  "clos": [
+   "CLO8",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Design a property-based address-plan validator.",
+  "guidance": "Generate aligned prefixes, verify disjointness and capacity, check host/gateway membership and uniqueness, explicitly handle /31 and /32 semantics, and test IPv4 and IPv6 separately."
+ },
+ {
+  "id": "UG10.1",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Write the two static routes needed for LANs 192.168.1.0/24 and 192.168.2.0/24 joined over 10.1.1.0/30. R1 is .1 and R2 is .2.",
+  "guidance": "On R1: ip route 192.168.2.0 255.255.255.0 10.1.1.2. On R2: ip route 192.168.1.0 255.255.255.0 10.1.1.1. Interface and host configuration must also be correct."
+ },
+ {
+  "id": "UG10.2",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Compare RIP and OSPF in metric, network knowledge and scale.",
+  "guidance": "RIP uses hop-count distance vectors and a small reachable hop range. OSPF distributes link state and computes cost-based shortest paths with area organisation. OSPF offers richer scaling but needs more configuration and state."
+ },
+ {
+  "id": "UG10.3",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "An OSPF path has three costs 4, 7 and 9. Compare it with a direct path of cost 25.",
+  "guidance": "The three-link cost is 20, lower than 25, so it wins under the simplified same-category comparison."
+ },
+ {
+  "id": "UG10.4",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Explain DHCPv4 discover, offer, request and acknowledgement.",
+  "guidance": "Discover locates servers; offer proposes configuration; request identifies the chosen lease request; acknowledgement confirms it. Relays and renewals may use different message paths from the initial broadcast sequence."
+ },
+ {
+  "id": "UG10.5",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "A remote ping fails although both routers show routes. Develop a diagnosis that includes the return path and host firewall.",
+  "guidance": "Verify link state and next-hop reachability, each LAN gateway, forward and reverse routes, ACLs and endpoint firewall rules. Test one hop at a time. A route to the destination does not guarantee that ICMP is permitted or that a response can return."
+ },
+ {
+  "id": "PG10.1",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the Bellman-Ford update and identify its information dependency.",
+  "guidance": "Each local estimate combines neighbour link cost and the neighbours prior advertised distance. State synchronous or asynchronous timing and finite-loop protection separately."
+ },
+ {
+  "id": "PG10.2",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "For edges A–B=1, B–D=8, A–C=4, C–D=1, compare two paths.",
+  "guidance": "A–B–D=9 versus A–C–D=5, so the latter is the minimum-cost route although the hop counts tie. After C–D removal the remaining indicated path costs 9."
+ },
+ {
+  "id": "PG10.3",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Why can a Dijkstra screenshot not certify OSPF correctness?",
+  "guidance": "It demonstrates graph calculation only. OSPF also requires neighbour state, reliable flooding, area rules, database synchronisation, timers and packet formats. State the tested scope."
+ },
+ {
+  "id": "PG10.4",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Design a convergence measurement with bounded uncertainty.",
+  "guidance": "Specify t0, probe schedule, required success count, endpoint/service and clock basis. Report failure runs and probe resolution, and distinguish model iterations from measured seconds."
+ },
+ {
+  "id": "PG10.5",
+  "chapter": 10,
+  "chapter_title": "Routing Name Services and Automatic Configuration",
+  "clos": [
+   "CLO3",
+   "CLO8"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Compare hop-count and bandwidth-derived costs for heterogeneous links.",
+  "guidance": "Construct a counterexample where fewer hops crosses a poor link. Explain configured reference bandwidth, uniform cost policy and why static cost need not represent live congestion."
+ },
+ {
+  "id": "UG11.1",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Compare peer-to-peer and three-tier client-server design for an examination system.",
+  "guidance": "A three-tier design centralises authoritative rules and separates GUI, application and database. Peer systems need distributed trust, consistency and recovery mechanisms; they may suit resource exchange but are harder to govern for authoritative examination records."
+ },
+ {
+  "id": "UG11.2",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Define each ACID property using course registration.",
+  "guidance": "Atomicity groups seat allocation and enrolment; consistency preserves capacity and uniqueness constraints; isolation prevents concurrent over-allocation; durability retains committed enrolment across supported failures."
+ },
+ {
+  "id": "UG11.3",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Design duplicate suppression for a payment API after a timeout.",
+  "guidance": "Use an authenticated client-scoped operation key, atomic recording of key and result, payload matching and a status endpoint. Retried requests use the same key. Do not claim exactly-once delivery across the network."
+ },
+ {
+  "id": "UG11.4",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "A backup runs every six hours. What is the approximate worst-case data loss without logs? Can this meet a two-hour RPO?",
+  "guidance": "Up to roughly six hours of changes can be lost just before the next successful backup. It does not meet a two-hour RPO; add recoverable logs or shorten and verify the backup interval."
+ },
+ {
+  "id": "UG11.5",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "State five concrete GUI or API requirements that improve platform independence and recoverability.",
+  "guidance": "A valid set includes documented UTF-8 encoding, stable typed API fields, explicit units and time zones, meaningful validation messages, bounded timeouts, accessible controls and a visible transaction-status query."
+ },
+ {
+  "id": "PG11.1",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the conservation invariant for a transfer and identify missing safety conditions.",
+  "guidance": "Show the sum is unchanged, then discuss identity, sufficient funds, precision, isolation, uniqueness and durability. Conservation alone does not establish authorised or correct execution."
+ },
+ {
+  "id": "PG11.2",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "For λ=45/s and μ=60/s, calculate M/M/1 utilisation, system time and number.",
+  "guidance": "ρ=.75; W=1/15 s=66.6667 ms; L=3. State Poisson/exponential/stability assumptions and avoid treating this as an observed deployment result."
+ },
+ {
+  "id": "PG11.3",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Design a durable idempotency table with payload matching.",
+  "guidance": "Use a unique authenticated-client/key scope, request hash and committed response. Atomically store it with business changes; reject mismatched reuse and define retention and concurrency behaviour."
+ },
+ {
+  "id": "PG11.4",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Analyse an outbox pattern for a payment followed by email.",
+  "guidance": "Commit payment plus an outbox event in one local transaction. A worker retries delivery using a message identity; handle duplicate consumer effects. Do not claim one local transaction controls a remote email server."
+ },
+ {
+  "id": "PG11.5",
+  "chapter": 11,
+  "chapter_title": "Peer Systems Client Server Design and Transactions",
+  "clos": [
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Design an API performance experiment distinguishing network and database delay.",
+  "guidance": "Instrument consistent timestamps and request IDs, control payload and concurrency, vary RTT independently where permitted, and record queue and database metrics. Report distributions and warm-up behaviour."
+ },
+ {
+  "id": "UG12.1",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "List six network OS functions and explain their value.",
+  "guidance": "A valid set is identity management, file sharing, print sharing, protocol networking, service control, logging, remote administration and access enforcement. Each supports controlled shared resource use or reliable operation."
+ },
+ {
+  "id": "UG12.2",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Contrast Linux with UNIX without describing them as identical products.",
+  "guidance": "UNIX is a historical and standards-related operating-system family; Linux is a Unix-like kernel commonly packaged into distributions. Similar commands do not make all versions or administration systems interchangeable."
+ },
+ {
+  "id": "UG12.3",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Explain why historical NetWare and Windows NT should be discussed but not recommended as new exposed servers.",
+  "guidance": "They explain the development of network services, but legacy releases lack the maintenance and protection expected for new Internet-connected deployment. Preserve historical study through documentation or controlled emulation."
+ },
+ {
+  "id": "UG12.4",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "A service process exists but port 8080 is unreachable. Outline a layered diagnostic sequence.",
+  "guidance": "Check interface and addressing, route, local listening socket and bind address, service configuration and logs, host firewall, then intermediate policy. Test locally before remotely and confirm the intended transport protocol."
+ },
+ {
+  "id": "UG12.5",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Design owner and group access for a shared teaching directory that students may read but not alter.",
+  "guidance": "Use an instructor owner with write permission and a student group with read/traverse permission, such as directory mode 750 where appropriate. Give files suitable read rights and verify with a real student identity; permissions on parent directories also matter."
+ },
+ {
+  "id": "PG12.1",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive permission-triplet extraction and test 0640.",
+  "guidance": "u=6 rw-, g=4 r--, o=0 ---. Explain numeric octal notation and distinguish file execute from directory traversal."
+ },
+ {
+  "id": "PG12.2",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Two independent complete alternatives have A1=.99 and A2=.98. Calculate combined availability.",
+  "guidance": "1−.01×.02=.9998=99.98 percent. A common failed directory or power supply can defeat the independence assumption."
+ },
+ {
+  "id": "PG12.3",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Explain why a listening process can remain unavailable to users.",
+  "guidance": "Check bind scope, transport, firewall, route, identity, permissions and dependencies. Process existence is one prerequisite, not end-to-end readiness."
+ },
+ {
+  "id": "PG12.4",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Design a least-privilege migration from a legacy file server.",
+  "guidance": "Inventory identities, ACLs, encodings and dependencies; map permissions, restore a sample, validate workflows, compare bytes and access, and retain a rollback plan."
+ },
+ {
+  "id": "PG12.5",
+  "chapter": 12,
+  "chapter_title": "Network Operating Systems and Shared Services",
+  "clos": [
+   "CLO7",
+   "CLO9"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Estimate a storage bottleneck with d=.008 s/request at λ=100/s.",
+  "guidance": "Ideal μ=125/s and ρ=.8 for that single resource. Concurrency and actual service distribution may change the model; adding network bandwidth alone does not remove the storage demand."
+ },
+ {
+  "id": "UG13.1",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Distinguish the Internet, web, intranet and extranet.",
+  "guidance": "The Internet is the interconnected network system; the web is one family of services on it; an intranet uses these technologies for an organisations controlled users; an extranet extends selected access to approved outsiders."
+ },
+ {
+  "id": "UG13.2",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Why is one send call not one guaranteed receive call in TCP?",
+  "guidance": "TCP provides an ordered byte stream. Reads reflect buffering and availability rather than application send boundaries. Define framing and read in a loop."
+ },
+ {
+  "id": "UG13.3",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Write the four-byte big-endian length prefix for a 258-byte payload in hexadecimal.",
+  "guidance": "258 decimal is 0x0102, so the prefix is 00 00 01 02. Validate the received length before allocation."
+ },
+ {
+  "id": "UG13.4",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "A web request returns HTTP 404. What has worked and what needs checking?",
+  "guidance": "A responding HTTP endpoint was reached and returned a resource-not-found result. Check hostname, path, routing within the application and resource existence. The result does not imply a disconnected link."
+ },
+ {
+  "id": "UG13.5",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Design logging for a small API without recording passwords or session tokens.",
+  "guidance": "Log timestamp, request ID, method, safe path template, status, elapsed time and authenticated non-secret account ID where authorised. Redact credentials, cookies and personal payloads; define retention and access controls."
+ },
+ {
+  "id": "PG13.1",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive four-byte big-endian encoding for 70000 and recover it.",
+  "guidance": "70000=0x00011170, bytes 00 01 11 70. Weighted sum 1×65536+17×256+112=70000. Validate an application-specific limit separately."
+ },
+ {
+  "id": "PG13.2",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Explain a UTF-8 framing error caused by counting characters before encoding.",
+  "guidance": "Some code points need multiple bytes. Prefix len(text.encode(\"utf-8\")), receive bytes fully, then decode with defined error handling."
+ },
+ {
+  "id": "PG13.3",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Design a bounded parser for malformed stream input.",
+  "guidance": "Bound header and payload reads, length and time, detect early EOF, reject oversized values before allocation and define encoding and message grammar. Test split headers and combined writes."
+ },
+ {
+  "id": "PG13.4",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Analyse a 404 observed through a reverse proxy.",
+  "guidance": "Distinguish proxy-generated and origin-generated responses using safe correlation logs and configuration; verify Host/path routing and cache behaviour without assuming the displayed server is the intended origin."
+ },
+ {
+  "id": "PG13.5",
+  "chapter": 13,
+  "chapter_title": "Internet Intranet Services and Network Programming",
+  "clos": [
+   "CLO3",
+   "CLO7",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Propose privacy-preserving HTTP performance logging.",
+  "guidance": "Allowlist method, route template, status, duration and non-secret correlation IDs, restrict retention/access and exclude raw credentials and sensitive query strings."
+ },
+ {
+  "id": "UG14.1",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "Write a policy allowing a management subnet SSH access while blocking student SSH access to a server.",
+  "guidance": "Permit the authorised management prefix to the servers TCP port 22, restrict student sources, and deny other unwanted management access according to the chosen rule ordering. Preserve existing authorised sessions while applying changes and test both outcomes."
+ },
+ {
+  "id": "UG14.2",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "Differentiate confidentiality, integrity and availability using a student record system.",
+  "guidance": "Confidentiality protects marks from unauthorised reading; integrity prevents unauthorised grade changes; availability allows authorised staff and students to use the service when required."
+ },
+ {
+  "id": "UG14.3",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "A 30-day service has 120 minutes downtime. Find availability.",
+  "guidance": "1 − 120/43,200 = 0.9972222, or approximately 99.7222 percent, with the stated downtime definition."
+ },
+ {
+  "id": "UG14.4",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Explain why live replication is not a sufficient backup against accidental deletion.",
+  "guidance": "Deletion or corruption can replicate to the copy. Versioned, separately protected recoverable copies preserve earlier states and must be tested."
+ },
+ {
+  "id": "UG14.5",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Design a restore test that verifies more than the existence of backup files.",
+  "guidance": "Restore to an isolated target, recover encryption keys, validate hashes and permissions, start the application, test representative transactions and measure completion time against RTO. Verify that the recovered point meets RPO."
+ },
+ {
+  "id": "PG14.1",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive availability from overlapping outage intervals.",
+  "guidance": "Sort and merge intervals, sum union lengths and divide by the complete observation duration. State planned-maintenance and partial-service definitions."
+ },
+ {
+  "id": "PG14.2",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "Under uniform failure phase derive mean data-loss exposure for periodic backups.",
+  "guidance": "Failure age U is uniform on [0,Δ), so E[U]=(1/Δ)∫0^Δu du=Δ/2. State that worst case approaches Δ and the model excludes failed backups and logs."
+ },
+ {
+  "id": "PG14.3",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Design a dual-stack firewall acceptance matrix.",
+  "guidance": "Cover authorised management and student flows, IPv4/IPv6, required ICMP control messages, directions and state. Inspect device rule placement and retain both positive and negative test evidence."
+ },
+ {
+  "id": "PG14.4",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Explain what a restored SHA-256 match establishes and omits.",
+  "guidance": "It establishes byte identity relative to a trusted recorded digest under the method. It omits metadata, access rights, database consistency, application readiness and complete RPO/RTO compliance."
+ },
+ {
+  "id": "PG14.5",
+  "chapter": 14,
+  "chapter_title": "System Administration Security Backup and Recovery",
+  "clos": [
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "Critique independence in redundant-server availability calculations.",
+  "guidance": "Identify common power, DNS, storage, identity and deployment faults. Use a dependency/fault-tree model or joint-failure evidence rather than multiplying unsupported marginals."
+ },
+ {
+  "id": "UG15.1",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 1,
+  "marks": 5,
+  "question": "A 25 MB decimal payload transfers in 10 s. Find goodput.",
+  "guidance": "25,000,000 × 8 / 10 = 20,000,000 b/s = 20 Mb/s of useful payload."
+ },
+ {
+  "id": "UG15.2",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 2,
+  "marks": 5,
+  "question": "A test sends 2,000 datagrams and receives 1,940 unique datagrams. Find the missing fraction.",
+  "guidance": "60/2,000 = 3 percent missing under the sequence and deadline assumptions. Count duplicates separately and allow a stated late-arrival window."
+ },
+ {
+  "id": "UG15.3",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 3,
+  "marks": 5,
+  "question": "Trials yield 8, 10 and 12 ms. Find the mean and sample standard deviation.",
+  "guidance": "Mean = 10 ms. Sample standard deviation = sqrt((4+0+4)/2) = 2 ms. This is not automatically the RFC-specific definition of jitter."
+ },
+ {
+  "id": "UG15.4",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 4,
+  "marks": 5,
+  "question": "Design a troubleshooting sequence for local success but remote failure of a TCP server.",
+  "guidance": "Check the bind address and local listener, host IP and route, client route and return path, firewall and intermediate rules, then authentication and protocol compatibility. Use local and remote port tests to narrow the layer."
+ },
+ {
+  "id": "UG15.5",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "UG core",
+  "number": 5,
+  "marks": 5,
+  "question": "Propose a defensible experiment comparing two network topologies and state two threats to validity.",
+  "guidance": "Keep endpoint capabilities, link rates, workload, duration and packet size fixed. Repeat tests and compare goodput, delay and loss. Background traffic and differing simulator models are threats; shared host CPU and warm caches are additional confounders."
+ },
+ {
+  "id": "PG15.1",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 1,
+  "marks": 10,
+  "question": "Derive the n−1 sample-variance denominator and explain its limitation.",
+  "guidance": "Show sum(x_i−x_bar)²=sum(x_i−μ)²−n(x_bar−μ)² and take expectations under iid finite variance, giving (n−1)σ². Dependence or nonstationarity changes the inference."
+ },
+ {
+  "id": "PG15.2",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 2,
+  "marks": 10,
+  "question": "For samples 8,10,12 ms compute mean, sample SD and standard error.",
+  "guidance": "Mean=10, sample SD=2, SE=2/sqrt(3)=1.154701 ms. A small-sample t interval requires its own multiplier and distribution assumptions."
+ },
+ {
+  "id": "PG15.3",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 3,
+  "marks": 10,
+  "question": "Design a paired topology comparison with randomised run order.",
+  "guidance": "Use matched workloads and endpoint resources, alternate/randomise order, preserve independent trial IDs and analyse paired effects with uncertainty and practical relevance."
+ },
+ {
+  "id": "PG15.4",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 4,
+  "marks": 10,
+  "question": "Explain why 10000 packets in one run are not automatically 10000 experimental replicates.",
+  "guidance": "Packets share queues, links, clocks and workload conditions. Define independent runs or model temporal dependence; avoid pseudoreplication and overconfident intervals."
+ },
+ {
+  "id": "PG15.5",
+  "chapter": 15,
+  "chapter_title": "Performance Troubleshooting Emerging Trends and Design Project",
+  "clos": [
+   "CLO6",
+   "CLO9",
+   "CLO10"
+  ],
+  "level": "PG extension",
+  "number": 5,
+  "marks": 10,
+  "question": "A 10 MB decimal transfer completes in 4 s with 2 percent missing test probes. Interpret both.",
+  "guidance": "Payload goodput=20 Mb/s. Probe nonresponse uses a separate denominator and timeout and cannot automatically be assigned to the file transfer or equated with application data loss."
+ }
+]

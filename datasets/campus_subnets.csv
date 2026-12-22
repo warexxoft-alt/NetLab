@@ -1,0 +1,6 @@
+department,required_hosts_now,growth_fraction,proposed_prefix
+Students,400,0.25,/23
+Staff,120,0.2,/24
+Laboratories,180,0.35,/24
+IoT,220,0.5,/23
+Guest,300,0.4,/23

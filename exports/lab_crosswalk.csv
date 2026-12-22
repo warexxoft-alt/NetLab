@@ -1,0 +1,33 @@
+source,their_lab,title,platform_labs,note
+CEN 451 manual,Lab 0,Environment Setup,L00,Covered by L00 (installation guide for all three tools + environment checker). The guide follows vendor documentation checked on 2026-11-13; the authoring tool could not install the tools itself.
+CEN 451 manual,Lab 1,Data Representation and Transmission Modes,L03 L04,
+CEN 451 manual,Lab 2,Line Coding and Modulation,L04 L03,Line coding is practised (L04); analogue modulation (ASK/FSK/PSK waveforms) appears only as bit-rate/baud problems - no dedicated modulation lab.
+CEN 451 manual,Lab 3,"Serial/Parallel Transmission, Synchronisation and Efficiency",L05 L06,
+CEN 451 manual,Lab 4,"Error Detection - Parity, Checksum and CRC",L07,
+CEN 451 manual,Lab 5,Error Correction (Hamming) and ARQ,L13 L14,
+CEN 451 manual,Lab 6,Huffman and Dynamic Huffman Coding,L15 L16,
+CEN 451 manual,Lab 7,Ethernet LAN and Switching,L31 L43 L17 L18,Switch learning is covered by problems (n8_learn) and the L31 device lab; there is no executable switch simulator.
+CEN 451 manual,Lab 8,IPv4/IPv6 Addressing and Subnetting,L12 L24,
+CEN 451 manual,Lab 9,"Routing - Static, RIP and OSPF",L32 L33 L34 L44 L23,
+CEN 451 manual,Lab 10,Protocol Analysis with Wireshark,L41 L42 L09 L10,
+CEN 451 manual,Lab 11,Client-Server and Peer-to-Peer Programming,L19 L38 L20,"Client-server is practised with real sockets (L19, L38); peer-to-peer appears only as a calculation (distribution time) - no P2P programming lab."
+CEN 451 manual,Lab 12,Network Services and NOS Administration,L21 L25 L39 L26,"NOS administration is modelled (permissions, DHCP/DNS behaviour); real Windows/Linux server administration needs a VM."
+CEN 451 manual,Lab 13,Performance Evaluation and Troubleshooting,L27 L28 L30 L37,
+CEN 451 manual,Lab 14,Network Security,L43 L35 L40 L21,
+CEN 451 manual,Lab 15,Capstone - Design a LAN / Client-Server Network,L29,
+Lab manual v7,Lab 1,Introduction to Network Simulation Tools and Basic Topology Design,L00 L02 L43 L29 L31,
+Lab manual v7,Lab 2,"Modes of Data Transmission, Synchronization and Efficiency",L05 L06 L03,
+Lab manual v7,Lab 3,"Error Detection - Parity, Checksum and CRC (Python)",L07,
+Lab manual v7,Lab 4,Data Compression - Huffman and Dynamic Huffman,L15 L16,
+Lab manual v7,Lab 5,Protocol Analysis and OSI/TCP-IP with Wireshark,L41 L42 L09 L10,
+Lab manual v7,Lab 6,"IP Addressing, Subnetting, VLSM and IPv4 Configuration",L12 L24,
+Lab manual v7,Lab 7,"Basic LAN Design, Switching and Static Routing",L31 L43 L32 L29,
+Lab manual v7,Lab 8,Dynamic Routing Protocols - RIP and OSPF,L33 L34 L44 L23,
+Lab manual v7,Lab 9,"Client-Server Architecture, DHCP, DNS and Basic Services",L19 L25 L35 L38,
+Lab manual v7,Lab 10,"Performance Measurement, Troubleshooting and Security Basics",L27 L28 L30 L40,
+Complete package,L1,VLANs and router-on-a-stick,L31,
+Complete package,L2,Static routing,L32,
+Complete package,L3,RIPv2,L33,
+Complete package,L4,Single-area OSPF,L34,
+Complete package,L5,DHCP and dual-stack policy,L35,
+Complete package,L6,Executed teaching models,L36,
