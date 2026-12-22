@@ -1,0 +1,7 @@
+packet_id,payload_bytes,ip_header_bytes,tcp_header_bytes,link_overhead_bytes,mtu_bytes
+1,100,20,20,18,1500
+2,800,20,20,18,1500
+3,1448,20,32,18,1500
+4,1460,20,20,18,1500
+5,1480,20,32,18,1500
+6,2000,20,20,18,1500

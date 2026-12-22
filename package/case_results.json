@@ -1,0 +1,657 @@
+{
+  "1": {
+    "payload_bps": 28000.0,
+    "offered_bps": 41440.0,
+    "margin_25_bps": 51800.0,
+    "per_source": [
+      {
+        "source_id": "S01",
+        "payload_bps": 720.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S02",
+        "payload_bps": 400.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S03",
+        "payload_bps": 1760.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S04",
+        "payload_bps": 960.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S05",
+        "payload_bps": 320.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S06",
+        "payload_bps": 1440.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S07",
+        "payload_bps": 800.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S08",
+        "payload_bps": 440.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S09",
+        "payload_bps": 1920.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S10",
+        "payload_bps": 640.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S11",
+        "payload_bps": 360.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S12",
+        "payload_bps": 1600.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S13",
+        "payload_bps": 880.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S14",
+        "payload_bps": 480.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S15",
+        "payload_bps": 1280.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S16",
+        "payload_bps": 720.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S17",
+        "payload_bps": 400.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S18",
+        "payload_bps": 1760.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S19",
+        "payload_bps": 960.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S20",
+        "payload_bps": 320.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S21",
+        "payload_bps": 1440.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S22",
+        "payload_bps": 800.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S23",
+        "payload_bps": 440.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S24",
+        "payload_bps": 1920.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S25",
+        "payload_bps": 640.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S26",
+        "payload_bps": 360.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S27",
+        "payload_bps": 1600.0,
+        "overhead_bps": 768.0
+      },
+      {
+        "source_id": "S28",
+        "payload_bps": 880.0,
+        "overhead_bps": 384.0
+      },
+      {
+        "source_id": "S29",
+        "payload_bps": 480.0,
+        "overhead_bps": 192.0
+      },
+      {
+        "source_id": "S30",
+        "payload_bps": 1280.0,
+        "overhead_bps": 768.0
+      }
+    ]
+  },
+  "2": [
+    {
+      "channel": "C1",
+      "linear_snr": 10.0,
+      "capacity_bps": 10378.294855911892,
+      "nyquist_bps": 12000.0
+    },
+    {
+      "channel": "C2",
+      "linear_snr": 100.0,
+      "capacity_bps": 19974.634448255383,
+      "nyquist_bps": 24000.0
+    },
+    {
+      "channel": "C3",
+      "linear_snr": 1.0,
+      "capacity_bps": 1000000.0,
+      "nyquist_bps": 4000000.0
+    },
+    {
+      "channel": "C4",
+      "linear_snr": 10.0,
+      "capacity_bps": 3459431.6186372973,
+      "nyquist_bps": 8000000.0
+    },
+    {
+      "channel": "C5",
+      "linear_snr": 100.0,
+      "capacity_bps": 6658211.482751795,
+      "nyquist_bps": 12000000.0
+    },
+    {
+      "channel": "C6",
+      "linear_snr": 31.622776601683793,
+      "capacity_bps": 10055615.346701039,
+      "nyquist_bps": 16000000.0
+    }
+  ],
+  "3": [
+    {
+      "format": "8N1",
+      "line_bps": 9600.0,
+      "idle_us": 0.0,
+      "payload_bps": 7680.0
+    },
+    {
+      "format": "8N1",
+      "line_bps": 9600.0,
+      "idle_us": 20.0,
+      "payload_bps": 7535.3218210361065
+    },
+    {
+      "format": "8N1",
+      "line_bps": 115200.0,
+      "idle_us": 0.0,
+      "payload_bps": 92160.0
+    },
+    {
+      "format": "8N1",
+      "line_bps": 115200.0,
+      "idle_us": 20.0,
+      "payload_bps": 74902.47074122237
+    },
+    {
+      "format": "8E1",
+      "line_bps": 9600.0,
+      "idle_us": 0.0,
+      "payload_bps": 6981.818181818182
+    },
+    {
+      "format": "8E1",
+      "line_bps": 9600.0,
+      "idle_us": 20.0,
+      "payload_bps": 6862.044317369549
+    },
+    {
+      "format": "8E1",
+      "line_bps": 115200.0,
+      "idle_us": 0.0,
+      "payload_bps": 83781.81818181818
+    },
+    {
+      "format": "8E1",
+      "line_bps": 115200.0,
+      "idle_us": 20.0,
+      "payload_bps": 69272.3992784125
+    },
+    {
+      "format": "7E1",
+      "line_bps": 9600.0,
+      "idle_us": 0.0,
+      "payload_bps": 6720.0
+    },
+    {
+      "format": "7E1",
+      "line_bps": 9600.0,
+      "idle_us": 20.0,
+      "payload_bps": 6593.406593406593
+    },
+    {
+      "format": "7E1",
+      "line_bps": 115200.0,
+      "idle_us": 0.0,
+      "payload_bps": 80640.0
+    },
+    {
+      "format": "7E1",
+      "line_bps": 115200.0,
+      "idle_us": 20.0,
+      "payload_bps": 65539.66189856957
+    }
+  ],
+  "4": [
+    {
+      "packet": 1,
+      "total_ip_bytes": 140,
+      "payload_fraction_in_defined_frame": 0.6329113924050633,
+      "exceeds_mtu": false
+    },
+    {
+      "packet": 2,
+      "total_ip_bytes": 840,
+      "payload_fraction_in_defined_frame": 0.9324009324009324,
+      "exceeds_mtu": false
+    },
+    {
+      "packet": 3,
+      "total_ip_bytes": 1500,
+      "payload_fraction_in_defined_frame": 0.9538866930171278,
+      "exceeds_mtu": false
+    },
+    {
+      "packet": 4,
+      "total_ip_bytes": 1500,
+      "payload_fraction_in_defined_frame": 0.9617918313570487,
+      "exceeds_mtu": false
+    },
+    {
+      "packet": 5,
+      "total_ip_bytes": 1532,
+      "payload_fraction_in_defined_frame": 0.9548387096774194,
+      "exceeds_mtu": true
+    },
+    {
+      "packet": 6,
+      "total_ip_bytes": 2040,
+      "payload_fraction_in_defined_frame": 0.9718172983479106,
+      "exceeds_mtu": true
+    }
+  ],
+  "5": [
+    {
+      "sample": 1,
+      "window_bound_bps": 20480000.0,
+      "srtt_ms": 100.0,
+      "rttvar_ms": 50.0,
+      "raw_rto_ms": 300.0,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 2,
+      "window_bound_bps": 17066666.666666668,
+      "srtt_ms": 102.5,
+      "rttvar_ms": 42.5,
+      "raw_rto_ms": 272.5,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 3,
+      "window_bound_bps": 22755555.555555556,
+      "srtt_ms": 100.9375,
+      "rttvar_ms": 35.0,
+      "raw_rto_ms": 240.9375,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 4,
+      "window_bound_bps": 12800000.0,
+      "srtt_ms": 108.3203125,
+      "rttvar_ms": 41.015625,
+      "raw_rto_ms": 272.3828125,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 5,
+      "window_bound_bps": 18618181.818181816,
+      "srtt_ms": 108.5302734375,
+      "rttvar_ms": 31.181640625,
+      "raw_rto_ms": 233.2568359375,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 6,
+      "window_bound_bps": 19504761.904761907,
+      "srtt_ms": 108.0889892578125,
+      "rttvar_ms": 24.268798828125,
+      "raw_rto_ms": 205.1641845703125,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 7,
+      "window_bound_bps": 14628571.428571427,
+      "srtt_ms": 112.07786560058594,
+      "rttvar_ms": 26.179351806640625,
+      "raw_rto_ms": 216.79527282714844,
+      "recommended_floor_rto_ms": 1000
+    },
+    {
+      "sample": 8,
+      "window_bound_bps": 20480000.0,
+      "srtt_ms": 110.5681324005127,
+      "rttvar_ms": 22.653980255126953,
+      "raw_rto_ms": 201.1840534210205,
+      "recommended_floor_rto_ms": 1000
+    }
+  ],
+  "6": {
+    "trials": 32,
+    "changed": 24,
+    "detected": 22,
+    "undetected_changed": 2
+  },
+  "7": {
+    "code": {
+      "A": "0",
+      "B": "10",
+      "C": "110",
+      "D": "1110",
+      "F": "11110",
+      "E": "11111"
+    },
+    "entropy": 2.0522492257800815,
+    "mean_bits": 2.08,
+    "raw_bits": 800,
+    "coded_bits": 208,
+    "metadata_bits": 128,
+    "total_bits": 336
+  },
+  "8": [
+    {
+      "event": 1,
+      "vlan": 10,
+      "action": "flood"
+    },
+    {
+      "event": 2,
+      "vlan": 10,
+      "action": "forward port 1"
+    },
+    {
+      "event": 3,
+      "vlan": 10,
+      "action": "forward port 2"
+    },
+    {
+      "event": 4,
+      "vlan": 20,
+      "action": "flood"
+    },
+    {
+      "event": 5,
+      "vlan": 20,
+      "action": "forward port 3"
+    },
+    {
+      "event": 6,
+      "vlan": 10,
+      "action": "forward port 2"
+    },
+    {
+      "event": 7,
+      "vlan": 10,
+      "action": "forward port 5"
+    },
+    {
+      "event": 8,
+      "vlan": 20,
+      "action": "flood"
+    }
+  ],
+  "9": [
+    {
+      "host": "PC1",
+      "issues": []
+    },
+    {
+      "host": "PC2",
+      "issues": []
+    },
+    {
+      "host": "PC3",
+      "issues": [
+        "gateway off link"
+      ]
+    },
+    {
+      "host": "PC4",
+      "issues": [
+        "reserved host address"
+      ]
+    },
+    {
+      "host": "PC5",
+      "issues": [
+        "duplicate address"
+      ]
+    }
+  ],
+  "10": {
+    "baseline": {
+      "distances": {
+        "R1": 0,
+        "R2": 2,
+        "R4": 4,
+        "R3": 1
+      },
+      "path": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "cost": 4,
+      "events": [
+        {
+          "settle": "R1",
+          "cost": 0
+        },
+        {
+          "settle": "R3",
+          "cost": 1
+        },
+        {
+          "settle": "R2",
+          "cost": 2
+        },
+        {
+          "settle": "R4",
+          "cost": 4
+        }
+      ]
+    },
+    "after_R2_R4_failure": {
+      "distances": {
+        "R1": 0,
+        "R2": 2,
+        "R3": 1,
+        "R4": 6
+      },
+      "path": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "cost": 6,
+      "events": [
+        {
+          "settle": "R1",
+          "cost": 0
+        },
+        {
+          "settle": "R3",
+          "cost": 1
+        },
+        {
+          "settle": "R2",
+          "cost": 2
+        },
+        {
+          "settle": "R4",
+          "cost": 6
+        }
+      ]
+    },
+    "distance_vector": {
+      "history": [
+        {
+          "round": 0,
+          "R1_to_R4": null
+        },
+        {
+          "round": 1,
+          "R1_to_R4": null
+        },
+        {
+          "round": 2,
+          "R1_to_R4": 4
+        }
+      ],
+      "final": {
+        "R1": {
+          "R1": 0,
+          "R2": 2,
+          "R3": 1,
+          "R4": 4
+        },
+        "R2": {
+          "R1": 2,
+          "R2": 0,
+          "R3": 3,
+          "R4": 2
+        },
+        "R3": {
+          "R1": 1,
+          "R2": 3,
+          "R3": 0,
+          "R4": 5
+        },
+        "R4": {
+          "R1": 4,
+          "R2": 2,
+          "R3": 5,
+          "R4": 0
+        }
+      }
+    },
+    "scope": "Static nonnegative undirected costs; synchronous DV; no protocol timers/packets/OSPF adjacency or measured device convergence"
+  },
+  "11": {
+    "new_effects": 3,
+    "replays": 2,
+    "rejected_mismatched_keys": 1,
+    "committed_units": 1000,
+    "reopen_verified": true
+  },
+  "12": [
+    {
+      "actor": "lecturer",
+      "resource": "notes",
+      "operation": "write",
+      "allowed": true
+    },
+    {
+      "actor": "student1",
+      "resource": "notes",
+      "operation": "read",
+      "allowed": true
+    },
+    {
+      "actor": "student1",
+      "resource": "notes",
+      "operation": "write",
+      "allowed": false
+    },
+    {
+      "actor": "visitor",
+      "resource": "notes",
+      "operation": "execute",
+      "allowed": false
+    },
+    {
+      "actor": "student1",
+      "resource": "data",
+      "operation": "read",
+      "allowed": true
+    },
+    {
+      "actor": "visitor",
+      "resource": "data",
+      "operation": "read",
+      "allowed": false
+    }
+  ],
+  "13": {
+    "total_requests": 6,
+    "transport_errors": 1,
+    "http_2xx": 3,
+    "http_4xx": 1,
+    "http_5xx": 1,
+    "payload_bytes": 5140,
+    "serial_elapsed_ms": 1210.0,
+    "serial_payload_goodput_bps": 33983.47107438017
+  },
+  "14": {
+    "union_downtime_min": 55.0,
+    "availability_percent": 99.87268518518519,
+    "rpo_fail_events": [
+      "2"
+    ],
+    "rto_fail_events": [
+      "3"
+    ]
+  },
+  "15": {
+    "mean_A": 20.0,
+    "mean_B": 22.0,
+    "paired_differences": [
+      1.0,
+      2.0,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "mean_difference": 2.0,
+    "sample_sd": 1.224744871391589,
+    "ci95_low": 0.47927838620836183,
+    "ci95_high": 3.520721613791638,
+    "assumption": "Independent paired trial differences, approximately normal, synthetic data"
+  }
+}

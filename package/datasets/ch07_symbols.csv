@@ -1,0 +1,7 @@
+symbol,count,raw_bits_per_symbol,metadata_bits
+A,50,8,128
+B,20,8,128
+C,12,8,128
+D,8,8,128
+E,6,8,128
+F,4,8,128

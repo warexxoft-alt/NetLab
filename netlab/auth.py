@@ -19,6 +19,8 @@ def _resolve_db_path():
     cands = []
     env = os.environ.get("NETLAB_DB", "").strip().strip(";").strip().strip('"')   # tolerate stray ';' or quotes from `set`
     if env: cands.append(os.path.abspath(os.path.expanduser(env)))
+    dd = os.environ.get("CPE451_DATA_DIR", "").strip()          # sealed deployments keep accounts outside the sealed content
+    if dd: cands.append(os.path.join(os.path.abspath(os.path.expanduser(dd)), "netlab_users.db"))
     try: cands.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "netlab_users.db"))   # app/code directory
     except NameError: cands.append(os.path.join(os.getcwd(), "netlab_users.db"))
     cands += [os.path.join(os.path.expanduser("~"), ".netlab", "netlab_users.db"),
@@ -27,6 +29,8 @@ def _resolve_db_path():
         try:
             os.makedirs(os.path.dirname(p), exist_ok=True)
             sqlite3.connect(p).close()          # proves the file can be created/opened
+            try: os.chmod(p, 0o600)             # accounts database: owner read/write only (POSIX)
+            except OSError: pass
             return p
         except (OSError, sqlite3.Error):
             continue
@@ -49,6 +53,15 @@ def _q(sql, args=(), fetch=None):
         c.commit(); return res
     finally:
         c.close()
+
+
+def _audit(action, detail="", username="-"):
+    """Tamper-evident audit event (never raises, never receives secrets)."""
+    try:
+        from security import audit
+        audit.log(action, detail, username)
+    except Exception:
+        pass
 
 
 def init_db():
@@ -98,6 +111,7 @@ def register_user(full_name, email, username, institution, role, pw, pw2):
             _hash(pw, salt), int(first), status, datetime.datetime.now().isoformat(timespec="seconds")))
     except sqlite3.IntegrityError:
         return False, ["That username or email is already registered."], None
+    _audit("register", f"role={role}, status={status}", username.strip())
     return True, [], ("admin" if first else status)
 
 
@@ -106,18 +120,23 @@ def authenticate(ident, pw):
     u = _q("SELECT * FROM users WHERE lower(username)=? OR email=?", (ident, ident), "one")
     if not u:
         _hash(pw, b"0" * 16)  # keep timing similar
+        _audit("login_failed", "unknown account", "-")
         return None, "Invalid username/email or password."
     if time.time() < u["locked_until"]:
+        _audit("login_locked", "", u["username"])
         return None, f"Too many failed attempts. Try again in {int((u['locked_until'] - time.time()) / 60) + 1} minute(s)."
     if not hmac.compare_digest(_hash(pw, bytes.fromhex(u["salt"])), u["pw_hash"]):
         fails = u["failed"] + 1
         lock = time.time() + LOCK_SECS if fails >= MAX_FAILS else 0
         _q("UPDATE users SET failed=?, locked_until=? WHERE id=?", (0 if lock else fails, lock, u["id"]))
+        _audit("login_failed", f"bad password ({fails} of {MAX_FAILS})", u["username"])
         return None, "Invalid username/email or password."
+    if u["status"] in ("pending", "disabled"): _audit("login_blocked", u["status"], u["username"])
     if u["status"] == "pending": return None, "Your registration is awaiting administrator approval."
     if u["status"] == "disabled": return None, "This account has been disabled. Contact the administrator."
     _q("UPDATE users SET failed=0, locked_until=0, last_login=? WHERE id=?",
        (datetime.datetime.now().isoformat(timespec="seconds"), u["id"]))
+    _audit("login", "", u["username"])
     return dict(u), ""
 
 
@@ -138,6 +157,7 @@ def change_password_form(user, forced=False):
         salt = secrets.token_bytes(16)
         _q("UPDATE users SET salt=?, pw_hash=?, must_change=0 WHERE id=?", (salt.hex(), _hash(n1, salt), user["id"]))
         user["must_change"] = 0
+        _audit("password_change", "", user.get("username", "-"))
         st.success("Password updated.")
         if forced: st.rerun()
 
@@ -150,6 +170,7 @@ def set_user_role(actor_id, username, new_role):
     if new_role not in ROLES: return False, "Unknown role."
     if not _q("SELECT 1 AS x FROM users WHERE username=?", (username,), "one"): return False, "User not found."
     _q("UPDATE users SET role=? WHERE username=?", (new_role, username))
+    _audit("role_change", f"{username} -> {new_role}", (_q("SELECT username FROM users WHERE id=?", (actor_id,), "one") or {"username": "?"})["username"])
     return True, f"{username} is now: {new_role}."
 
 
@@ -159,7 +180,7 @@ def auth_gate():
     if u:
         row = _q("SELECT * FROM users WHERE id=?", (u["id"],), "one")
         if not row or row["status"] != "active":
-            st.session_state.clear(); st.rerun()
+            st.session_state.clear(); st.rerun(); st.stop()      # account deleted/disabled -> back to the login screen
         u.clear(); u.update(dict(row))
         if u.get("must_change"):
             st.title("🔒 Set a new password")
@@ -207,6 +228,8 @@ def auth_gate():
 
 
 def page_admin():
+    if not (st.session_state.get("user") or {}).get("is_admin"):
+        st.error("Administrators only."); return
     st.header("Administration - user accounts")
     rows = _q("SELECT id,username,full_name,email,role,institution,status,is_admin,created,last_login FROM users ORDER BY id", fetch="all")
     st.dataframe(pd.DataFrame([dict(r) for r in rows]), use_container_width=True)
@@ -224,10 +247,10 @@ def page_admin():
     if not others: st.info("No other users yet."); return
     target = st.selectbox("Select user", others)
     c = st.columns(5)
-    if c[0].button("Approve / enable"): _q("UPDATE users SET status='active', failed=0, locked_until=0 WHERE username=?", (target,)); st.rerun()
-    if c[1].button("Disable"): _q("UPDATE users SET status='disabled' WHERE username=?", (target,)); st.rerun()
-    if c[2].button("Toggle admin"): _q("UPDATE users SET is_admin=1-is_admin WHERE username=?", (target,)); st.rerun()
-    if c[3].button("Delete"): _q("DELETE FROM users WHERE username=?", (target,)); st.rerun()
+    if c[0].button("Approve / enable"): _audit("admin_action", "enable " + target, st.session_state["user"]["username"]); _q("UPDATE users SET status='active', failed=0, locked_until=0 WHERE username=?", (target,)); st.rerun()
+    if c[1].button("Disable"): _audit("admin_action", "disable " + target, st.session_state["user"]["username"]); _q("UPDATE users SET status='disabled' WHERE username=?", (target,)); st.rerun()
+    if c[2].button("Toggle admin"): _audit("admin_action", "toggle_admin " + target, st.session_state["user"]["username"]); _q("UPDATE users SET is_admin=1-is_admin WHERE username=?", (target,)); st.rerun()
+    if c[3].button("Delete"): _audit("admin_action", "delete " + target, st.session_state["user"]["username"]); _q("DELETE FROM users WHERE username=?", (target,)); st.rerun()
     with st.form("reset_pw"):
         new = st.text_input("Set temporary password for selected user", type="password")
         if st.form_submit_button("Reset password"):

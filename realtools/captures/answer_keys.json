@@ -1,0 +1,212 @@
+{
+ "C1": {
+  "file": "01_arp_icmp_unreachable.pcap",
+  "title": "First contact: ARP, ping and a host unreachable",
+  "truth": {
+   "packets": 12,
+   "arp_requests": 1,
+   "arp_replies": 1,
+   "echo_rtts_ms": [
+    1.2,
+    0.9,
+    1.1,
+    1.0
+   ],
+   "echo_unanswered": 1,
+   "unreachable_codes": [
+    1
+   ],
+   "unreachable_from": "192.168.10.1",
+   "protocols": {
+    "ARP": 2,
+    "ICMP": 10
+   },
+   "duration_s": 9.0
+  }
+ },
+ "C2": {
+  "file": "02_dns_failures.pcap",
+  "title": "Name resolution: success, NXDOMAIN and a failing primary resolver",
+  "truth": {
+   "packets": 8,
+   "queries": [
+    {
+     "qname": "www.example.org",
+     "queries": 1,
+     "answered": true,
+     "rcode": 0,
+     "answers": [
+      "203.0.113.80"
+     ],
+     "delay_ms": 12.5
+    },
+    {
+     "qname": "wwww.example.org",
+     "queries": 1,
+     "answered": true,
+     "rcode": 3,
+     "answers": [],
+     "delay_ms": 8.0
+    },
+    {
+     "qname": "intranet.campus.example",
+     "queries": 3,
+     "answered": true,
+     "rcode": 0,
+     "answers": [
+      "192.168.10.80"
+     ],
+     "delay_ms": 3020.0,
+     "servers": [
+      "192.168.10.53",
+      "192.168.10.54"
+     ]
+    }
+   ],
+   "protocols": {
+    "DNS": 8
+   }
+  }
+ },
+ "C3": {
+  "file": "03_dhcp_rogue_server.pcap",
+  "title": "DHCP: DORA and a rogue server",
+  "truth": {
+   "packets": 5,
+   "sequence": [
+    "Discover",
+    "Offer",
+    "Offer",
+    "Request",
+    "Ack"
+   ],
+   "offers": [
+    {
+     "server": "192.168.10.1",
+     "yiaddr": "192.168.10.101",
+     "router": "192.168.10.1"
+    },
+    {
+     "server": "192.168.10.250",
+     "yiaddr": "192.168.10.150",
+     "router": "192.168.10.250"
+    }
+   ],
+   "lease_s": 86400,
+   "router": "192.168.10.1",
+   "dns": "192.168.10.53",
+   "mask": "255.255.255.0",
+   "server": "192.168.10.1",
+   "rogue_server": "192.168.10.250",
+   "protocols": {
+    "DHCP": 5
+   }
+  }
+ },
+ "C4": {
+  "file": "04_http_session.pcap",
+  "title": "One web page: handshake, request, segmented response, close, and a refused port",
+  "truth": {
+   "packets": 15,
+   "streams": [
+    {
+     "server": "203.0.113.80:80",
+     "handshake": true,
+     "reset": false,
+     "syn_to_synack_ms": 40.0,
+     "initial_rtt_ms": 40.1,
+     "bytes_client": 81,
+     "bytes_server": 2966,
+     "retransmissions": 0,
+     "dup_acks": 0,
+     "closed_with_fin": true
+    },
+    {
+     "server": "203.0.113.80:8080",
+     "handshake": false,
+     "reset": true,
+     "bytes_client": 0,
+     "bytes_server": 0
+    }
+   ],
+   "http_response_bytes": 2966,
+   "http_segments": 3,
+   "protocols": {
+    "TCP": 13,
+    "HTTP": 2
+   }
+  }
+ },
+ "C5": {
+  "file": "05_tcp_loss_recovery.pcap",
+  "title": "TCP loss recovery: duplicate ACKs, fast retransmit and a timeout",
+  "truth": {
+   "packets": 23,
+   "stream": {
+    "handshake": true,
+    "bytes_server": 14600,
+    "retransmissions": 2,
+    "fast_retransmissions": 1,
+    "timeout_retransmissions": 1,
+    "dup_acks": 3,
+    "initial_rtt_ms": 20.1,
+    "syn_to_synack_ms": 20.0,
+    "closed_with_fin": false
+   },
+   "segments_sent": 12,
+   "protocols": {
+    "TCP": 23
+   }
+  }
+ },
+ "C6": {
+  "file": "06_trunk_ospf_nd.pcap",
+  "title": "Trunk, OSPF neighbour that never forms, and IPv6 neighbour discovery",
+  "truth": {
+   "packets": 18,
+   "vlans": [
+    10,
+    20
+   ],
+   "ospf": {
+    "hellos": 6,
+    "routers": [
+     "1.1.1.1",
+     "2.2.2.2",
+     "3.3.3.3"
+    ],
+    "mismatch": true,
+    "params": {
+     "1.1.1.1": {
+      "hello": 10,
+      "dead": 40
+     },
+     "2.2.2.2": {
+      "hello": 10,
+      "dead": 40
+     },
+     "3.3.3.3": {
+      "hello": 5,
+      "dead": 20
+     }
+    }
+   },
+   "nd": {
+    "solicitations": 1,
+    "advertisements": 1
+   },
+   "echo_rtts_ms": [
+    0.8,
+    0.8,
+    0.8,
+    0.9,
+    0.9
+   ],
+   "protocols": {
+    "ICMP": 10,
+    "OSPF": 6,
+    "ICMPv6": 2
+   }
+  }
+ }
+}

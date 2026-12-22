@@ -1,0 +1,30 @@
+{
+ "checked": "2026-11-13",
+ "how_checked": "web search on 2026-11-13; sources are vendor pages and third-party summaries. VERIFY each item on the vendor site before class - versions and download rules change.",
+ "packet_tracer": {
+  "current_major": "9.0 (9.0.0 released Oct-Dec 2025 per third-party reports)",
+  "also_seen": "8.2.2 still recommended by some sources for CCNA-style courses",
+  "download": "Cisco Networking Academy (netacad.com) Resource Hub; a free Networking Academy / SkillsForAll account is required (e.g. via the free 'Getting Started with Cisco Packet Tracer' course). Do not use third-party download sites.",
+  "platforms": "Windows 10/11, macOS, Ubuntu LTS (64-bit)",
+  "resources": "about 4 GB RAM minimum / 8 GB recommended; roughly 1.4 GB installed (third-party figure)",
+  "sources": ["https://www.netpilot.io/cisco-packet-tracer-download", "https://packettracernetwork.com/", "https://www.securitylab.ru/blog/personal/Bitbox/362675.php"]
+ },
+ "wireshark": {
+  "stable_branch": "4.6.x (4.6.0 released October 2025; 4.6.8 maintenance release reported)",
+  "windows": "installer bundles Npcap 1.83; WinPcap and AirPcap are no longer supported",
+  "macos": "single universal installer (Intel + Apple Silicon)",
+  "linux": "from the distribution repository (version may lag); Debian/Ubuntu ask whether non-root users may capture",
+  "download": "https://www.wireshark.org/download.html",
+  "sources": ["https://www.wireshark.org/docs/relnotes/wireshark-4.6.0.html", "https://www.helpnetsecurity.com/2025/10/23/wireshark-4-6-0-released/"]
+ },
+ "gns3": {
+  "stable_line": "2.2.x (2.2.57 Mar 2026; 2.2.59 and 2.2.61 reported Jul 2026)",
+  "new_line": "3.0.x (3.0.6 Jan 2026) with a secured v3 REST API (token login); some sources still call it beta",
+  "linux": "ppa:gns3/ppa on Ubuntu (gns3-server, gns3-gui; dynamips is a recommended package); or pipx install gns3-server on Debian",
+  "download": "https://www.gns3.com/software/download (free account needed for the download page)",
+  "vm": "GNS3 VM appliance (VirtualBox / VMware / Hyper-V / KVM) for heavier topologies",
+  "api": "2.2.x: /v2 (no login by default); 3.0.x: /v3 with authentication",
+  "sources": ["https://computingforgeeks.com/install-gns3-ubuntu", "https://github.com/GNS3/gns3-server", "https://packettracernetwork.com/download/download-gns3.html"]
+ },
+ "minimums_used_by_env_check": {"python": "3.9", "wireshark": "4.0", "gns3": "2.2", "ram_gb": 8, "free_disk_gb": 20}
+}

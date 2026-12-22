@@ -193,6 +193,7 @@ def page_designer():
         d["mbps"] = c[2].number_input("Avg Mbps per client", 0.1, 1000.0, 5.0, key=f"mb{pid}")
         d["wan"] = c[3].selectbox("WAN type", ["DHCP (ISP)", "Static IP"], key=f"wa{pid}")
         d["services"] = st.multiselect("Protocols / services", list(SERVICES), [s for s in p["services"] if s in SERVICES], key=f"ms{pid}")
+    st.session_state["design_params"] = {k: d[k] for k in ("clients", "switches", "routers", "servers", "printers", "aps", "vlans", "ports", "topology", "firewall", "dmz", "security", "base", "uplink", "mbps", "wan", "services")}
     try:
         df = ip_plan(d)
     except ValueError as e:

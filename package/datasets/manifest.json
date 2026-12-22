@@ -1,0 +1,270 @@
+[
+  {
+    "chapter": 1,
+    "file": "ch01_traffic.csv",
+    "rows": 30,
+    "fields": [
+      "source_id",
+      "payload_bytes",
+      "overhead_bytes",
+      "period_s"
+    ],
+    "units": {
+      "payload_bytes": "bytes",
+      "overhead_bytes": "bytes",
+      "period_s": "seconds"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Heterogeneous periodic sensor traffic"
+  },
+  {
+    "chapter": 2,
+    "file": "ch02_channel.csv",
+    "rows": 6,
+    "fields": [
+      "channel_id",
+      "bandwidth_hz",
+      "snr_db",
+      "states"
+    ],
+    "units": {
+      "bandwidth_hz": "hertz",
+      "snr_db": "decibels",
+      "states": "dimensionless"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Noiseless signalling and AWGN capacity bounds"
+  },
+  {
+    "chapter": 3,
+    "file": "ch03_uart.csv",
+    "rows": 12,
+    "fields": [
+      "format",
+      "line_bps",
+      "data_bits",
+      "start_bits",
+      "parity_bits",
+      "stop_bits",
+      "idle_us"
+    ],
+    "units": {
+      "line_bps": "bits per second",
+      "idle_us": "microseconds"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Framing efficiency with elapsed idle time"
+  },
+  {
+    "chapter": 4,
+    "file": "ch04_packets.csv",
+    "rows": 6,
+    "fields": [
+      "packet_id",
+      "payload_bytes",
+      "ip_header_bytes",
+      "tcp_header_bytes",
+      "link_overhead_bytes",
+      "mtu_bytes"
+    ],
+    "units": {
+      "all size fields": "bytes"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Defined-layer overhead and MTU checking"
+  },
+  {
+    "chapter": 5,
+    "file": "ch05_rtt.csv",
+    "rows": 8,
+    "fields": [
+      "sample_id",
+      "rtt_ms",
+      "window_bytes",
+      "clock_granularity_ms"
+    ],
+    "units": {
+      "rtt_ms": "milliseconds",
+      "window_bytes": "bytes",
+      "clock_granularity_ms": "milliseconds"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "RTO estimator order and window bound"
+  },
+  {
+    "chapter": 6,
+    "file": "ch06_errors.csv",
+    "rows": 32,
+    "fields": [
+      "trial_id",
+      "data",
+      "generator",
+      "codeword",
+      "received",
+      "flipped_bits",
+      "remainder"
+    ],
+    "units": {
+      "flipped_bits": "count"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "CRC finite-frame error experiment; preserve leading zeros"
+  },
+  {
+    "chapter": 7,
+    "file": "ch07_symbols.csv",
+    "rows": 6,
+    "fields": [
+      "symbol",
+      "count",
+      "raw_bits_per_symbol",
+      "metadata_bits"
+    ],
+    "units": {
+      "count": "symbols",
+      "metadata_bits": "bits"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Static Huffman source model and metadata accounting"
+  },
+  {
+    "chapter": 8,
+    "file": "ch08_frames.csv",
+    "rows": 8,
+    "fields": [
+      "event",
+      "vlan",
+      "ingress",
+      "source",
+      "destination"
+    ],
+    "units": {
+      "ingress": "logical port number"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "VLAN-scoped source learning and source movement"
+  },
+  {
+    "chapter": 9,
+    "file": "ch09_hosts.csv",
+    "rows": 5,
+    "fields": [
+      "host",
+      "address",
+      "prefix",
+      "gateway"
+    ],
+    "units": {
+      "prefix": "bits"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Intentional faults: off-link gateway, broadcast host and duplicate"
+  },
+  {
+    "chapter": 10,
+    "file": "ch10_edges.csv",
+    "rows": 5,
+    "fields": [
+      "source",
+      "target",
+      "cost",
+      "delay_ms",
+      "active"
+    ],
+    "units": {
+      "cost": "configured dimensionless weight",
+      "delay_ms": "illustrative one-way milliseconds"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Undirected topology; cost and delay are different attributes"
+  },
+  {
+    "chapter": 11,
+    "file": "ch11_requests.csv",
+    "rows": 6,
+    "fields": [
+      "request",
+      "client",
+      "operation_key",
+      "amount_units"
+    ],
+    "units": {
+      "amount_units": "exact integer teaching units"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Duplicate keys and deliberately mismatched reuse"
+  },
+  {
+    "chapter": 12,
+    "file": "ch12_permissions.csv",
+    "rows": 6,
+    "fields": [
+      "resource",
+      "mode_octal",
+      "owner",
+      "group",
+      "actor",
+      "member",
+      "operation"
+    ],
+    "units": {
+      "mode_octal": "octal string; not decimal"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Simplified owner/group/other permission model"
+  },
+  {
+    "chapter": 13,
+    "file": "ch13_http.csv",
+    "rows": 6,
+    "fields": [
+      "request",
+      "status",
+      "payload_bytes",
+      "elapsed_ms",
+      "transport_error"
+    ],
+    "units": {
+      "payload_bytes": "bytes",
+      "elapsed_ms": "milliseconds"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Separate received HTTP status from transport failure"
+  },
+  {
+    "chapter": 14,
+    "file": "ch14_outages.csv",
+    "rows": 3,
+    "fields": [
+      "event",
+      "start_min",
+      "end_min",
+      "backup_age_min",
+      "restore_duration_min",
+      "rpo_target_min",
+      "rto_target_min"
+    ],
+    "units": {
+      "all time fields": "minutes from common observation start or duration as named"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Overlapping service outages; 30-day observation"
+  },
+  {
+    "chapter": 15,
+    "file": "ch15_trials.csv",
+    "rows": 5,
+    "fields": [
+      "trial",
+      "topology_A_mbps",
+      "topology_B_mbps",
+      "load_percent"
+    ],
+    "units": {
+      "throughput fields": "megabits per second",
+      "load_percent": "percent"
+    },
+    "origin": "Synthetic teaching scenario generated with seed 451",
+    "purpose": "Five paired synthetic independent trial scenarios; differences 1,2,1,2,4"
+  }
+]

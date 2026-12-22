@@ -1,0 +1,7 @@
+resource,mode_octal,owner,group,actor,member,operation
+notes,750,lecturer,cpe451,lecturer,1,write
+notes,750,lecturer,cpe451,student1,1,read
+notes,750,lecturer,cpe451,student1,1,write
+notes,750,lecturer,cpe451,visitor,0,execute
+data,640,lecturer,cpe451,student1,1,read
+data,640,lecturer,cpe451,visitor,0,read

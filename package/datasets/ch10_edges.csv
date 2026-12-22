@@ -1,0 +1,6 @@
+source,target,cost,delay_ms,active
+R1,R2,2,3,1
+R2,R4,2,3,1
+R1,R3,1,2,1
+R3,R4,5,4,1
+R2,R3,3,2,1

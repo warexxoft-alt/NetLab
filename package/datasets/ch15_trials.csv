@@ -1,0 +1,6 @@
+trial,topology_A_mbps,topology_B_mbps,load_percent
+1,18,19,40
+2,19,21,50
+3,20,21,60
+4,21,23,70
+5,22,26,80

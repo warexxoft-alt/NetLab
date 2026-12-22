@@ -1,0 +1,4 @@
+event,start_min,end_min,backup_age_min,restore_duration_min,rpo_target_min,rto_target_min
+1,600,620,30,60,60,120
+2,610,635,90,110,60,120
+3,1800,1820,45,150,60,120
